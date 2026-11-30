@@ -1,6 +1,42 @@
 {
  "reports": [
   {
+   "date": "2026-11-30",
+   "headline": "No qualifiers: thin post-holiday slate; Chagee near-miss as revenue +25% is mostly store-mix shift",
+   "summary": "Very few companies reported over the Thanksgiving weekend. Chagee (CHA, ~$11) posted revenue +25% and GAAP profit +22% with same-store sales turning positive, but system GMV grew only 12%, non-GAAP profit rose 4%, and there was no guidance. X Financial reported a 61% revenue drop and a loss.",
+   "html": "<h2>Finalists</h2>\n<p>None today. The post-Thanksgiving window was very thin: Friday's half-session had almost no reports and only a handful of names reported before Monday's open. The one sizable cheap reporter, Chagee, came close but missed on quality of growth.</p>\n<h2>Near-miss</h2>\n<div class=\"card\"><p><span class=\"tk\">CHA</span> Chagee Holdings — ~$11.09–11.43 pre-market (<span class=\"up\">+3–7%</span> vs $10.72 close; sources differ), mkt cap ~$2.1B</p>\n<div class=\"tablewrap\"><table>\n<tr><th>Metric</th><th>Q3 2026</th><th>YoY</th></tr>\n<tr><td>Net revenue</td><td>RMB4,013M (US$598.6M)</td><td>+25.1%</td></tr>\n<tr><td>GMV</td><td>RMB8,878M</td><td>+12.0% (overseas +105%)</td></tr>\n<tr><td>GAAP net income</td><td>RMB484.9M</td><td>+21.9%</td></tr>\n<tr><td>Non-GAAP net income</td><td>RMB523.6M</td><td>+4.1% (margin 13.0% vs 15.7%)</td></tr>\n<tr><td>Operating income</td><td>RMB605.7M</td><td>+33.3%</td></tr>\n<tr><td>Same-store GMV</td><td>+1.9%</td><td>vs −16.1% in Q2</td></tr>\n</table></div>\n<p>Positives: profitable, operating cash flow ~RMB791M, net cash with no meaningful debt, same-store sales turned positive (Sept–Oct double-digit per management), new policy to pay out at least 50% of net income for three years plus a ~US$1.95/ADS special dividend payable Dec 4 (record date Nov 23, already passed). Stock was beaten down before the print.</p>\n<p>Why it missed: headline revenue growth is mostly mix shift — company-owned revenue +178.5% (915 vs 367 stores) while franchised revenue grew only 3.4% and system GMV 12%. Non-GAAP profit up just 4% with margin compression. No guidance given and no consensus figures found, so a beat could not be verified. CEO change (COO Dengfeng Yin replaces Junjie Zhang, who stays Chairman). Cash and deposits fell to RMB5.4B from RMB7.9B at year-end (dividends/buybacks).</p></div>\n<h2>Reported but failed</h2>\n<div class=\"tablewrap\"><table>\n<tr><th>Ticker</th><th>Why</th></tr>\n<tr><td>XYF (X Financial)</td><td>Reported Fri: revenue −60.7% YoY on much lower loan volumes; swung to RMB159.6M net loss.</td></tr>\n<tr><td>BOSC, HMR</td><td>Micro-cap pre-market reporters; outside the size/liquidity screen, not reviewed.</td></tr>\n<tr><td>LEDS, UFG</td><td>Listed for Friday on one calendar; no results located.</td></tr>\n</table></div>\n<h2>Market context</h2>\n<p>Futures higher on renewed AI optimism (Nasdaq 100 futures ~+1.1% early). Micron, AMD, Broadcom up; Microchip +2.3% on a data-center unit spin-off plan and upper-half sales outlook; Lindblad +24% on a $41/share cash buyout by Advance. Money markets price a quarter-point Fed hike next week; November payrolls Friday (consensus ~+90K). Tonight: Rubrik; Tuesday: Marvell, Okta.</p>\n<p class=\"note\">Premarket mover pages from Chartmill and Benzinga could not be loaded, so small-cap coverage this morning may be incomplete.</p>\n<p class=\"note\">Option quotes before 9:30am ET are stale; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "Chagee Q3 2026 results (StockTitan)",
+     "url": "https://www.stocktitan.net/news/CHA/chagee-announces-third-quarter-2026-unaudited-financial-bacy0hfr49du.html"
+    },
+    {
+     "title": "Chagee Q3 2026 earnings call transcript (Investing.com)",
+     "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-chagee-posts-strong-q3-2026-growth-as-stock-rises-premarket-93CH-5056011"
+    },
+    {
+     "title": "X Financial Q3 2026 results (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/x-financial-reports-third-quarter-2026-unaudited-financial-results-302951437.html"
+    },
+    {
+     "title": "Earnings calendar week of Nov 30 (StockTitan)",
+     "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-november-30-2026"
+    },
+    {
+     "title": "Earnings Nov 30 (Hyperstocks)",
+     "url": "https://terminal.hyperstocks.io/earnings-calendar/2026-11-30"
+    },
+    {
+     "title": "Premarket movers (Investing.com)",
+     "url": "https://www.investing.com/news/stock-market-news/premarket-movers-microchip-circle-and-globus-medical-gain-5055546"
+    },
+    {
+     "title": "Premarket brief Nov 30 (Unusual Whales)",
+     "url": "https://unusualwhales.com/news/premarket-brief-stocks-futures-ai-shares-steady-2026-11-30"
+    }
+   ]
+  },
+  {
    "date": "2026-11-27",
    "headline": "Black Friday half day: no earnings qualifiers; futures jump on chip rebound",
    "summary": "Thursday's holiday left the earnings calendar empty, so there are no finalists today. Futures pointed to a strong open for Friday's half-day session (S&P 500 +1.6%, Nasdaq 100 +2.3%) as chip stocks rebounded and Q3 GDP was revised up to 4.3%.",
