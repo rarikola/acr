@@ -1,6 +1,54 @@
 {
  "reports": [
   {
+   "date": "2026-12-03",
+   "headline": "No qualifiers: Netskope's +27% beat is above $20 and still loss-making; C3.ai pulls guidance",
+   "summary": "No cheap name cleared the screen. Netskope grew revenue and ARR 27% and beat its own guidance, but trades near $31 after hours and is still unprofitable. C3.ai fell about 18% after withdrawing guidance, while Snowflake and Five Below rose and Salesforce fell in a weak pre-market.",
+   "html": "<h2>Finalists</h2>\n<p>None today. Wednesday after the close and Thursday before the open brought mostly large caps (CRM, SNOW, ZS, FIVE, DG, KR, HRL, Canadian banks). The cheap names that reported failed on growth, profitability or size.</p>\n<h2>Closest near-miss</h2>\n<div class=\"card\"><span class=\"tk\">NTSK</span> Netskope — closed $28.32, $31.50 after hours <span class=\"up\">(+11.2%)</span>, above the price band.<br>\nFQ3 revenue $233.3M, <span class=\"up\">+27% YoY</span>; ARR $960M, +27%. Beat its own guidance on every forecast metric. Non-GAAP net loss -$0.01/share (vs -$0.10 a year ago); free cash flow $25.1M (vs $10.6M); about $1.1B in cash and securities.<br>\nQ4 revenue guide $244–246M; FY27 revenue $899–901M, non-GAAP net loss -$0.11/share, FCF margin about 2%.<br>\n<b>Why it failed:</b> above $20 and still loss-making (GAAP operating loss $70.7M, about -30% of revenue). CFO change: Greg Kitchener replaces Drew Del Matto (planned succession).</div>\n<h2>Other cheap names that reported</h2>\n<div class=\"tablewrap\"><table><tr><th>Ticker</th><th>Why it failed</th></tr>\n<tr><td>AI (C3.ai)</td><td><span class=\"down\">-17.8% to $9.02</span> pre-market. Revenue $53.2M (slight beat), adj. loss -$0.17 vs -$0.21 est., but full-year guidance withdrawn and Q3 guide $47–57M allows another sequential decline.</td></tr>\n<tr><td>CSIQ (Canadian Solar)</td><td>Q3 revenue $1.41B, -5% YoY; gross margin 13.5% (from 17.2%); net loss $321M (-$4.92/share) incl. $263M impairment; $7.3B debt.</td></tr>\n<tr><td>AOUT (American Outdoor Brands)</td><td>Strong quarter (sales +8.3%, adj. EBITDA +50%, GAAP EPS $0.49, no debt, guidance midpoints raised) but growth under 20% and market cap below ~$300M.</td></tr>\n<tr><td>PHR (Phreesia)</td><td>Revenue $129.1M, +7% (helped by AccessOne deal); profitable with FCF $16.3M, but growth too slow; FY guide only narrowed.</td></tr>\n<tr><td>CAL (Caleres)</td><td>Sales +0.3%; adj. EPS $0.60 (+58%), but Q4 guide calls for lower sales and possible loss on softening demand.</td></tr>\n<tr><td>LE (Lands' End)</td><td>Revenue -5.9%; net loss $25.7M; adj. EBITDA fell to $0.5M from $30.3M.</td></tr>\n<tr><td>AEO (American Eagle)</td><td><span class=\"down\">~-10%</span> pre-market: sales below estimates, comps -1% (third straight decline).</td></tr>\n<tr><td>TLYS, DXLG, MNY, CRMT, HNNA</td><td>Micro-caps or thin options; not screened.</td></tr></table></div>\n<h2>Larger movers and macro</h2>\n<p><span class=\"tk\">SNOW</span> <span class=\"up\">+5–7%</span>: revenue +43% to $1.74B vs $1.65B est., product-revenue guide raised, expanded Microsoft deal, new CFO. <span class=\"tk\">FIVE</span> <span class=\"up\">+5–8%</span>: sales +25.4%, comps +15.9%, adj. EPS $1.55 vs ~$1.16–1.22 est. <span class=\"tk\">ZS</span> <span class=\"up\">+8.5%</span>. <span class=\"tk\">CRM</span> <span class=\"down\">-8.8%</span> to ~$175.50. <span class=\"tk\">HRL</span> <span class=\"down\">-7%</span> on a FY27 EPS guide of $1.32–1.42 vs $1.57 est. <span class=\"tk\">BLBD</span> <span class=\"down\">-18.6%</span> on a FY27 EBITDA guide about half of FY26. DG <span class=\"down\">-3%</span> (sales miss); KR <span class=\"down\">-3%</span> despite a raised EPS guide and $2B buyback.</p>\n<p>Futures weak: SPY about -1.2% pre-market as bitcoin hit a two-year low (MSTR -15%, COIN -13%). Cybersecurity and quantum names rallied on an NSA encryption warning (PANW +9%, CRWD +7%, IONQ/RGTI/QBTS +8–9%). NVDA about -2% ahead of Senate testimony on chip diversion to China.</p>\n<p class=\"note\">Option quotes before 9:30am ET are stale; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "Earnings Whispers: after the close Dec 2",
+     "url": "https://www.earningswhispers.com/calendar/20261202/3"
+    },
+    {
+     "title": "Earnings Whispers: before the open Dec 3",
+     "url": "https://www.earningswhispers.com/calendar/20261203/1"
+    },
+    {
+     "title": "Investing.com: premarket movers",
+     "url": "https://www.investing.com/news/stock-market-news/premarket-movers-snowflake-five-below-jump-c3ai--american-eagle-fall-5064242"
+    },
+    {
+     "title": "Unusual Whales: premarket brief",
+     "url": "https://unusualwhales.com/news/premarket-brief-stocks-salesforce-hormel-snowflake-2026-12-03"
+    },
+    {
+     "title": "Netskope Q3 FY27 8-K summary",
+     "url": "https://unusual-whales.ghost.io/unusual_blog/post/netskope-8-k-cfo-transition-third-quarter-fiscal-2027-results-2026-12-02/"
+    },
+    {
+     "title": "Canadian Solar Q3 2026 (SEC 6-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001375877/000110465926134061/tm2630991d1_ex99-1.htm"
+    },
+    {
+     "title": "American Outdoor Brands Q2 FY27 (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001808997/000180899726000060/aout-20261202xexx991.htm"
+    },
+    {
+     "title": "Phreesia Q3 FY27 (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001412408/000141240826000269/phr-ex991q3fy27.htm"
+    },
+    {
+     "title": "Caleres Q3 2026 (StockTitan)",
+     "url": "https://www.stocktitan.net/news/CAL/caleres-reports-third-quarter-2026-mxfeju3mmssh.html"
+    },
+    {
+     "title": "Lands' End Q3 FY26 (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000799288/000119312526485898/le-ex99_1.htm"
+    }
+   ]
+  },
+  {
    "date": "2026-12-02",
    "headline": "No qualifiers: Ooma's +27% quarter is mostly acquisitions (~10% organic); software slate skews expensive",
    "summary": "No cheap name cleared the screen. Ooma (~$18 close, ~+16% pre-market) beat and raised, but organic growth was about 10%. Cerence is cheap with strong free cash flow but guides flat revenue. GitLab jumped ~27% on a beat-and-raise while MongoDB, Credo and Marvell fell.",
