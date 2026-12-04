@@ -33,6 +33,17 @@ header.site .wrap{display:flex;align-items:center;justify-content:space-between;
 nav{white-space:nowrap}
 nav a{text-decoration:none;color:var(--muted);font-size:.92rem;margin-left:18px}
 nav a:hover{color:var(--ink)}
+.dd{position:relative;display:inline-block;margin-left:18px}
+.dd>button{background:none;border:0;padding:0;font:inherit;font-size:.92rem;color:var(--muted);cursor:pointer}
+.dd>button:hover,.dd.open>button,.dd>button.on{color:var(--ink)}
+.dd>button::after{content:"";display:inline-block;margin-left:5px;vertical-align:2px;border:4px solid transparent;border-top-color:currentColor;border-bottom:0}
+.dd .menu{display:none;position:absolute;right:0;top:calc(100% + 10px);min-width:150px;background:var(--surface);border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:6px;z-index:20}
+.dd.open .menu{display:block}
+@media (hover:hover){.dd:hover .menu{display:block}.dd .menu::before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px}}
+.dd .menu a{display:block;margin:0;padding:8px 12px;border-radius:6px;color:var(--ink);white-space:nowrap}
+.dd .menu a:hover{background:var(--bg)}
+.dd .menu a.on{box-shadow:inset 3px 0 0 var(--accent);background:var(--bg)}
+@media (max-width:420px){.dd{margin-left:12px}}
 main .wrap{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:40px;padding-top:36px;padding-bottom:56px}
 @media (max-width:860px){main .wrap{grid-template-columns:1fr;gap:28px}}
 article{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:32px 36px;min-width:0}
@@ -92,7 +103,7 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
       <svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#0f2a4a"/><path d="M16 6l3 7h7l-5.6 4.3L22.5 25 16 20.4 9.5 25l2.1-7.7L6 13h7z" fill="#e8b64c"/></svg>
       <div><b>Astra Capital Research</b><span>Daily pre-market earnings screen</span></div>
     </a>
-    <nav><a href="#/">Latest</a><a href="/picks.html">Picks</a><a href="#/about">About</a></nav>
+    <nav><div class="dd" data-g="latest"><button type="button" aria-haspopup="true" aria-expanded="false">Latest</button><div class="menu"><a href="/#/" data-k="latest-u20">Under $20</a><a href="/#/all" data-k="latest-all">$20+</a></div></div><div class="dd" data-g="picks"><button type="button" aria-haspopup="true" aria-expanded="false">Picks</button><div class="menu"><a href="/picks.html#under20" data-k="picks-u20">Under $20</a><a href="/picks.html#all" data-k="picks-all">$20+</a></div></div><a href="/#/about">About</a></nav>
   </div>
 </header>
 
@@ -106,7 +117,7 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
       <div class="cal" id="cal"></div>
       <div class="about">
         <h4>Method</h4>
-        Each trading morning we review companies that reported since the prior session and keep only those showing strong revenue growth (roughly 20%+ for Under $20, 15%+ for All), profitability or improving margins, and strong guidance. Two screens: <b>Under $20</b> (low-priced shares with liquid options) and <b>All</b> (the strongest names at any price).
+        Each trading morning we review companies that reported since the prior session and keep only those showing strong revenue growth (roughly 20%+ for Under $20, 15%+ for $20+), profitability or improving margins, and strong guidance. Two screens: <b>Under $20</b> (low-priced shares with liquid options) and <b>$20+</b> (the strongest names priced $20 and up).
       </div>
     </aside>
   </div>
@@ -125,7 +136,7 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
   function base(){ return screen==='all' ? '#/all/' : '#/'; }
   function tabs(){
     return '<nav class="tabs" aria-label="Screen"><a href="#/"'+(screen==='under20'?' class="on"':'')+'>Under $20</a>'+
-           '<a href="#/all"'+(screen==='all'?' class="on"':'')+'>All</a></nav>';
+           '<a href="#/all"'+(screen==='all'?' class="on"':'')+'>$20+</a></nav>';
   }
   var $r = document.getElementById('report'), $a = document.getElementById('archive');
   document.getElementById('yr').textContent = new Date().getFullYear();
@@ -180,18 +191,18 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
   function renderAbout(){
     renderArchive(null);
     $r.innerHTML = '<div class="kicker">About</div><h1>Astra Capital Research</h1>'+
-      '<p>A daily pre-market screen of companies that reported earnings since the previous session. It runs as two screens: <b>Under $20</b>, focused on low-priced shares with actively traded options, and <b>All</b>, the strongest names at any share price. Both use the same fundamentals filter, except the growth bar:</p>'+
-      '<ul><li>Revenue growth of roughly 20%+ year over year (Under $20) or 15%+ (All), or clearly accelerating</li><li>Profitable, or with clearly improving margins / EBITDA</li><li>A beat on revenue and/or EPS, with raised or strong guidance</li><li>Healthy cash flow and manageable debt</li></ul>'+
+      '<p>A daily pre-market screen of companies that reported earnings since the previous session. It runs as two screens: <b>Under $20</b>, focused on low-priced shares with actively traded options, and <b>$20+</b>, the strongest names priced $20 and up. Both use the same fundamentals filter, except the growth bar:</p>'+
+      '<ul><li>Revenue growth of roughly 20%+ year over year (Under $20) or 15%+ ($20+), or clearly accelerating</li><li>Profitable, or with clearly improving margins / EBITDA</li><li>A beat on revenue and/or EPS, with raised or strong guidance</li><li>Healthy cash flow and manageable debt</li></ul>'+
       '<p>Each report lists any finalists with key numbers and red flags, plus notable names that failed the filter and why. Reports often find nothing that qualifies, and that is reported plainly.</p>'+
       '<p class="note">Option quotes before 9:30am ET are stale, and implied volatility typically falls after earnings. This site is research only and not investment advice.</p>';
     document.title = 'About · Astra Capital Research';
   }
 
   function renderReport(date){
-    if(!reports.length){ $r.innerHTML=tabs()+'<p class="empty">'+(screen==='all'?'No “All” report yet. The first one publishes with the next morning screen.':'No reports published yet.')+'</p>'; renderArchive(null); return; }
+    if(!reports.length){ $r.innerHTML=tabs()+'<p class="empty">'+(screen==='all'?'No $20+ report yet. The first one publishes with the next morning screen.':'No reports published yet.')+'</p>'; renderArchive(null); return; }
     var r = reports.find(function(x){return x.date===date;}) || reports[0];
     renderArchive(r.date);
-    $r.innerHTML = tabs()+'<div class="kicker">Pre-market earnings screen · '+(screen==='all'?'All prices':'Under $20')+'</div>'+
+    $r.innerHTML = tabs()+'<div class="kicker">Pre-market earnings screen · '+(screen==='all'?'$20+':'Under $20')+'</div>'+
       '<h1>'+esc(r.headline||'Daily screen')+'</h1>'+
       '<div class="meta">'+fmtDate(r.date)+'</div>'+
       (r.summary?'<p class="summary">'+esc(r.summary)+'</p>':'')+
@@ -216,6 +227,26 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
     route();
   }).catch(function(){ $r.innerHTML='<p class="empty">Could not load reports.</p>'; });
   window.addEventListener('hashchange', route);
+})();
+</script>
+<script>
+(function(){
+  var dds=document.querySelectorAll('.dd');
+  function closeAll(e){Array.prototype.forEach.call(dds,function(d){ if(!e||!d.contains(e.target)){d.classList.remove('open');d.querySelector('button').setAttribute('aria-expanded','false');} });}
+  Array.prototype.forEach.call(dds,function(d){
+    var b=d.querySelector('button');
+    b.addEventListener('click',function(ev){ev.stopPropagation();var o=!d.classList.contains('open');closeAll();d.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');});
+    Array.prototype.forEach.call(d.querySelectorAll('.menu a'),function(a){a.addEventListener('click',function(){closeAll();});});
+  });
+  document.addEventListener('click',closeAll);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+  function mark(){
+    var page=/picks\.html$/.test(location.pathname)?'picks':'latest', h=location.hash;
+    var key = page==='picks' ? (h==='#all'?'picks-all':'picks-u20') : (/^#\/about/.test(h)?'':(/^#\/all/.test(h)?'latest-all':'latest-u20'));
+    Array.prototype.forEach.call(document.querySelectorAll('.dd .menu a'),function(a){a.className=a.getAttribute('data-k')===key?'on':'';});
+    Array.prototype.forEach.call(dds,function(d){d.querySelector('button').className = key.indexOf(d.getAttribute('data-g'))===0?'on':'';});
+  }
+  window.addEventListener('hashchange',mark); mark();
 })();
 </script>
 </body>

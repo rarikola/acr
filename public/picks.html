@@ -33,6 +33,17 @@ header.site .wrap{display:flex;align-items:center;justify-content:space-between;
 nav{white-space:nowrap}
 nav a{text-decoration:none;color:var(--muted);font-size:.92rem;margin-left:18px}
 nav a:hover,nav a.on{color:var(--ink)}
+.dd{position:relative;display:inline-block;margin-left:18px}
+.dd>button{background:none;border:0;padding:0;font:inherit;font-size:.92rem;color:var(--muted);cursor:pointer}
+.dd>button:hover,.dd.open>button,.dd>button.on{color:var(--ink)}
+.dd>button::after{content:"";display:inline-block;margin-left:5px;vertical-align:2px;border:4px solid transparent;border-top-color:currentColor;border-bottom:0}
+.dd .menu{display:none;position:absolute;right:0;top:calc(100% + 10px);min-width:150px;background:var(--surface);border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:6px;z-index:20}
+.dd.open .menu{display:block}
+@media (hover:hover){.dd:hover .menu{display:block}.dd .menu::before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px}}
+.dd .menu a{display:block;margin:0;padding:8px 12px;border-radius:6px;color:var(--ink);white-space:nowrap}
+.dd .menu a:hover{background:var(--bg)}
+.dd .menu a.on{box-shadow:inset 3px 0 0 var(--accent);background:var(--bg)}
+@media (max-width:420px){.dd{margin-left:12px}}
 @media (max-width:420px){nav a{margin-left:12px}}
 main .wrap{padding-top:36px;padding-bottom:56px}
 .panel{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:32px 36px}
@@ -95,7 +106,7 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
       <svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#0f2a4a"/><path d="M16 6l3 7h7l-5.6 4.3L22.5 25 16 20.4 9.5 25l2.1-7.7L6 13h7z" fill="#e8b64c"/></svg>
       <div><b>Astra Capital Research</b><span>Daily pre-market earnings screen</span></div>
     </a>
-    <nav><a href="/#/">Latest</a><a href="/picks.html" class="on">Picks</a><a href="/#/about">About</a></nav>
+    <nav><div class="dd" data-g="latest"><button type="button" aria-haspopup="true" aria-expanded="false">Latest</button><div class="menu"><a href="/#/" data-k="latest-u20">Under $20</a><a href="/#/all" data-k="latest-all">$20+</a></div></div><div class="dd" data-g="picks"><button type="button" aria-haspopup="true" aria-expanded="false">Picks</button><div class="menu"><a href="/picks.html#under20" data-k="picks-u20">Under $20</a><a href="/picks.html#all" data-k="picks-all">$20+</a></div></div><a href="/#/about">About</a></nav>
   </div>
 </header>
 
@@ -104,7 +115,7 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
     <section class="panel">
       <div class="kicker">Track record</div>
       <h1>Pick Tracker</h1>
-      <nav class="tabs" id="tabs" aria-label="Screen"><a href="#under20" data-t="under20">Under $20</a><a href="#all" data-t="all">All</a></nav>
+      <nav class="tabs" id="tabs" aria-label="Screen"><a href="#under20" data-t="under20">Under $20</a><a href="#all" data-t="all">$20+</a></nav>
       <div class="meta" id="meta">Loading prices…</div>
 
       <div class="tiles" id="tiles"></div>
@@ -117,7 +128,7 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
 
       <h2>How picks are scored</h2>
       <ul class="rules">
-        <li><b>Under $20</b> shows picks from the Under $20 screen; <b>All</b> shows every pick from both screens.</li>
+        <li><b>Under $20</b> shows picks from the Under $20 screen; <b>$20+</b> shows picks from the $20+ screen.</li>
         <li>Every finalist from the daily screen is added on its report date. Entries are never edited or removed, including losers.</li>
         <li><b>Entry</b> is the official opening price on the pick date. Reports are published before the open, so this is the first price anyone could trade at.</li>
         <li><b>Open picks</b> use the latest quote, delayed about 15 minutes.</li>
@@ -200,7 +211,7 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
   function render(data, msg){
     last = {data:data, msg:msg};
     document.getElementById('hz').textContent = data.horizon_days || 30;
-    var picks = (data.picks || []).filter(function(r){ return tab==='all' || !isAllScreen(r); });
+    var picks = (data.picks || []).filter(function(r){ return tab==='all' ? isAllScreen(r) : !isAllScreen(r); });
     var s = summarize(picks);
     var open = picks.filter(function(r){return r.status!=='closed';});
     var closed = picks.filter(function(r){return r.status==='closed';});
@@ -210,7 +221,7 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
       tile('Avg return', s.avg_return==null?'—':pct(s.avg_return), 'per pick, entry to now/exit') +
       tile('Avg vs SPY', s.avg_vs_spy==null?'—':pct(s.avg_vs_spy), 'same window as each pick') +
       tile('Best / worst', s.best?esc(s.best)+' / '+esc(s.worst):'—', '');
-    table($open, open, false, tab==='under20' ? 'No open Under $20 picks right now.' : 'No open picks right now.');
+    table($open, open, false, tab==='under20' ? 'No open Under $20 picks right now.' : 'No open $20+ picks right now.');
     table($closed, closed, true, 'No closed picks yet. The first ones close '+(open.length?d(open.map(function(r){return r.exit_target;}).sort()[0]):'after 30 days')+'.');
     if(msg){ $meta.textContent = msg; return; }
     var t = new Date(data.updated);
@@ -234,6 +245,26 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
   setTab();
   load();
   setInterval(load, 5*60*1000);
+})();
+</script>
+<script>
+(function(){
+  var dds=document.querySelectorAll('.dd');
+  function closeAll(e){Array.prototype.forEach.call(dds,function(d){ if(!e||!d.contains(e.target)){d.classList.remove('open');d.querySelector('button').setAttribute('aria-expanded','false');} });}
+  Array.prototype.forEach.call(dds,function(d){
+    var b=d.querySelector('button');
+    b.addEventListener('click',function(ev){ev.stopPropagation();var o=!d.classList.contains('open');closeAll();d.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');});
+    Array.prototype.forEach.call(d.querySelectorAll('.menu a'),function(a){a.addEventListener('click',function(){closeAll();});});
+  });
+  document.addEventListener('click',closeAll);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+  function mark(){
+    var page=/picks\.html$/.test(location.pathname)?'picks':'latest', h=location.hash;
+    var key = page==='picks' ? (h==='#all'?'picks-all':'picks-u20') : (/^#\/about/.test(h)?'':(/^#\/all/.test(h)?'latest-all':'latest-u20'));
+    Array.prototype.forEach.call(document.querySelectorAll('.dd .menu a'),function(a){a.className=a.getAttribute('data-k')===key?'on':'';});
+    Array.prototype.forEach.call(dds,function(d){d.querySelector('button').className = key.indexOf(d.getAttribute('data-g'))===0?'on':'';});
+  }
+  window.addEventListener('hashchange',mark); mark();
 })();
 </script>
 </body>
