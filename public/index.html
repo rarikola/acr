@@ -106,7 +106,7 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
       <div class="cal" id="cal"></div>
       <div class="about">
         <h4>Method</h4>
-        Each trading morning we review companies that reported since the prior session and keep only those showing roughly 20%+ revenue growth, profitability or improving margins, and strong guidance. Two screens: <b>Under $20</b> (low-priced shares with liquid options) and <b>All</b> (the strongest names at any price).
+        Each trading morning we review companies that reported since the prior session and keep only those showing strong revenue growth (roughly 20%+ for Under $20, 15%+ for All), profitability or improving margins, and strong guidance. Two screens: <b>Under $20</b> (low-priced shares with liquid options) and <b>All</b> (the strongest names at any price).
       </div>
     </aside>
   </div>
@@ -180,8 +180,8 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
   function renderAbout(){
     renderArchive(null);
     $r.innerHTML = '<div class="kicker">About</div><h1>Astra Capital Research</h1>'+
-      '<p>A daily pre-market screen of companies that reported earnings since the previous session. It runs as two screens: <b>Under $20</b>, focused on low-priced shares with actively traded options, and <b>All</b>, the strongest names at any share price. Both use the same fundamentals filter:</p>'+
-      '<ul><li>Revenue growth of roughly 20%+ year over year, or clearly accelerating</li><li>Profitable, or with clearly improving margins / EBITDA</li><li>A beat on revenue and/or EPS, with raised or strong guidance</li><li>Healthy cash flow and manageable debt</li></ul>'+
+      '<p>A daily pre-market screen of companies that reported earnings since the previous session. It runs as two screens: <b>Under $20</b>, focused on low-priced shares with actively traded options, and <b>All</b>, the strongest names at any share price. Both use the same fundamentals filter, except the growth bar:</p>'+
+      '<ul><li>Revenue growth of roughly 20%+ year over year (Under $20) or 15%+ (All), or clearly accelerating</li><li>Profitable, or with clearly improving margins / EBITDA</li><li>A beat on revenue and/or EPS, with raised or strong guidance</li><li>Healthy cash flow and manageable debt</li></ul>'+
       '<p>Each report lists any finalists with key numbers and red flags, plus notable names that failed the filter and why. Reports often find nothing that qualifies, and that is reported plainly.</p>'+
       '<p class="note">Option quotes before 9:30am ET are stale, and implied volatility typically falls after earnings. This site is research only and not investment advice.</p>';
     document.title = 'About · Astra Capital Research';

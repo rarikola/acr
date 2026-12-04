@@ -71,6 +71,26 @@
    "premarket_ref": null,
    "report": "/#/2026-11-20",
    "note": "Revenue +39%, adj. net income ~+87%, EPS beat; stock down ~45% in a year"
+  },
+  {
+   "id": "2026-12-04-IOT",
+   "date": "2026-12-04",
+   "symbol": "IOT",
+   "name": "Samsara Inc.",
+   "direction": "long",
+   "premarket_ref": 42.35,
+   "report": "/#/all/2026-12-04",
+   "note": "[All] Revenue +30% with GAAP profit; beat and guided above consensus"
+  },
+  {
+   "id": "2026-12-04-S",
+   "date": "2026-12-04",
+   "symbol": "S",
+   "name": "SentinelOne, Inc.",
+   "direction": "long",
+   "premarket_ref": 29.2,
+   "report": "/#/all/2026-12-04",
+   "note": "[All] Revenue +22%, beat, raised FY27 guidance, FCF up, $300M buyback"
   }
  ]
 }
