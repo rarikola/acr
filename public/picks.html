@@ -78,6 +78,12 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 .empty{color:var(--muted);padding:18px 12px}
 ul.rules{padding-left:1.2em;margin:8px 0}
 ul.rules li{margin:4px 0}
+
+.tabs{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:4px 0 16px;background:var(--bg)}
+.tabs a{padding:7px 16px;font-size:.9rem;font-weight:600;text-decoration:none;color:var(--muted)}
+.tabs a+a{border-left:1px solid var(--line)}
+.tabs a:hover{color:var(--ink)}
+.tabs a.on{background:var(--brand);color:var(--surface)}
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:.82rem}
 footer .wrap{padding-top:22px;padding-bottom:30px}
 </style>
@@ -98,6 +104,7 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
     <section class="panel">
       <div class="kicker">Track record</div>
       <h1>Pick Tracker</h1>
+      <nav class="tabs" id="tabs" aria-label="Screen"><a href="#under20" data-t="under20">Under $20</a><a href="#all" data-t="all">All</a></nav>
       <div class="meta" id="meta">Loading prices…</div>
 
       <div class="tiles" id="tiles"></div>
@@ -110,6 +117,7 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
 
       <h2>How picks are scored</h2>
       <ul class="rules">
+        <li><b>Under $20</b> shows picks from the Under $20 screen; <b>All</b> shows every pick from both screens.</li>
         <li>Every finalist from the daily screen is added on its report date. Entries are never edited or removed, including losers.</li>
         <li><b>Entry</b> is the official opening price on the pick date. Reports are published before the open, so this is the first price anyone could trade at.</li>
         <li><b>Open picks</b> use the latest quote, delayed about 15 minutes.</li>
@@ -170,9 +178,30 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
     el.innerHTML = head(closed) + (rows.length ? rows.map(row).join('') : '<tr><td colspan="8" class="empty">'+emptyMsg+'</td></tr>');
   }
 
-  function render(data){
+  var last = null, tab = 'under20';
+  function isAllScreen(r){ return /^\/#\/all\//.test(r.report||'') || /^\[All\]/.test(r.note||''); }
+  function summarize(rows){
+    var scored = rows.filter(function(r){return r.ret!=null;}), cl = scored.filter(function(r){return r.status==='closed';});
+    function avg(a){return a.length?Math.round(100*a.reduce(function(x,y){return x+y;},0)/a.length)/100:null;}
+    function wr(a){return a.length?Math.round(1000*a.filter(function(r){return r.ret>0;}).length/a.length)/10:null;}
+    function pick(f){return scored.length?scored.reduce(function(a,b){return f(b.ret,a.ret)?b:a;}).symbol:null;}
+    return {total:rows.length, open:rows.filter(function(r){return r.status==='open';}).length, closed:cl.length,
+      win_rate:wr(scored), win_rate_closed:wr(cl), avg_return:avg(scored.map(function(r){return r.ret;})),
+      avg_vs_spy:avg(scored.filter(function(r){return r.vs_spy!=null;}).map(function(r){return r.vs_spy;})),
+      best:pick(function(a,b){return a>b;}), worst:pick(function(a,b){return a<b;})};
+  }
+  function setTab(){
+    tab = location.hash==='#all' ? 'all' : 'under20';
+    Array.prototype.forEach.call(document.querySelectorAll('#tabs a'), function(a){ a.className = a.getAttribute('data-t')===tab?'on':''; });
+    if(last) render(last.data, last.msg);
+  }
+  window.addEventListener('hashchange', setTab);
+
+  function render(data, msg){
+    last = {data:data, msg:msg};
     document.getElementById('hz').textContent = data.horizon_days || 30;
-    var picks = data.picks || [], s = data.summary || {};
+    var picks = (data.picks || []).filter(function(r){ return tab==='all' || !isAllScreen(r); });
+    var s = summarize(picks);
     var open = picks.filter(function(r){return r.status!=='closed';});
     var closed = picks.filter(function(r){return r.status==='closed';});
     $tiles.innerHTML =
@@ -181,8 +210,9 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
       tile('Avg return', s.avg_return==null?'—':pct(s.avg_return), 'per pick, entry to now/exit') +
       tile('Avg vs SPY', s.avg_vs_spy==null?'—':pct(s.avg_vs_spy), 'same window as each pick') +
       tile('Best / worst', s.best?esc(s.best)+' / '+esc(s.worst):'—', '');
-    table($open, open, false, 'No open picks right now.');
+    table($open, open, false, tab==='under20' ? 'No open Under $20 picks right now.' : 'No open picks right now.');
     table($closed, closed, true, 'No closed picks yet. The first ones close '+(open.length?d(open.map(function(r){return r.exit_target;}).sort()[0]):'after 30 days')+'.');
+    if(msg){ $meta.textContent = msg; return; }
     var t = new Date(data.updated);
     $meta.textContent = 'Prices delayed ~15 minutes · updated '+t.toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'});
   }
@@ -190,10 +220,9 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
   // If live prices can't be loaded, still show the pick log itself.
   function fallback(){
     fetch('/picks.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(p){
-      var rows=(p.picks||[]).map(function(x){return {date:x.date,symbol:x.symbol,name:x.name,direction:x.direction,report:x.report,status:'nodata'};})
+      var rows=(p.picks||[]).map(function(x){return {date:x.date,symbol:x.symbol,name:x.name,direction:x.direction,report:x.report,note:x.note,status:'nodata'};})
         .sort(function(a,b){return a.date<b.date?1:-1;});
-      render({horizon_days:p.horizon_days,picks:rows,summary:{total:rows.length,open:0,closed:0},updated:new Date().toISOString()});
-      $meta.textContent='Live prices are temporarily unavailable. Showing the pick log only.';
+      render({horizon_days:p.horizon_days,picks:rows,updated:new Date().toISOString()}, 'Live prices are temporarily unavailable. Showing the pick log only.');
     }).catch(function(){ $meta.textContent='Could not load picks.'; });
   }
 
@@ -202,6 +231,7 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
       .then(function(data){ if(!data.ok) throw 0; render(data); })
       .catch(fallback);
   }
+  setTab();
   load();
   setInterval(load, 5*60*1000);
 })();
