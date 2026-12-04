@@ -1,6 +1,70 @@
 {
  "reports": [
   {
+   "date": "2026-12-04",
+   "headline": "No qualifiers: Smith & Wesson's 22% beat-and-raise is partly acquisition-driven, with negative cash flow and new debt",
+   "summary": "No cheap name cleared the screen. Smith & Wesson beat estimates and raised guidance after buying Savage Arms, rising about 10% pre-market to a 52-week high, but organic growth was lower and free cash flow was negative. SentinelOne grew 22% but trades near $29, while UiPath and Guidewire fell on soft guidance.",
+   "html": "<h2>Finalists</h2>\n<p>None today. Thursday after the close brought mostly larger software names (S, PATH, PD, GWRE, VEEV, DOCU, IOT, ULTA). The one cheap name with 20%+ headline growth, Smith &amp; Wesson, fell short on organic growth, cash flow and debt.</p>\n<h2>Closest near-miss</h2>\n<div class=\"card\"><span class=\"tk\">SWBI</span> Smith &amp; Wesson Brands, closed $16.43, pre-market about $18.13&ndash;18.21 <span class=\"up\">(+10&ndash;11%)</span>, above its $17.56 52-week high.<br>\nFQ2 (Oct) net sales $151.8M, <span class=\"up\">+21.8% YoY</span>, vs. about $132&ndash;138M expected. Non-GAAP EPS $0.15 vs. $0.11 est. (GAAP $0.08). Gross margin 28.0% (from 24.3%); adj. EBITDAS $21.5M (+48%).<br>\nGuidance raised: Q3 sales at least +45% YoY (S&amp;W-branded at least +20%); FY27 revenue about +30% (S&amp;W-branded +10&ndash;15% ex-Savage). Management cited a sharp rise in orders in late November.<br>\n<b>Why it failed:</b> the 21.8% includes about 8 business days of Savage Arms (closed Oct 21; contribution not disclosed). Organic growth was lower (S&amp;W sporting-goods shipments +6.8%, handguns +9.2%, long guns -5.2%). Free cash flow was -$20.4M in the quarter and -$41.1M year to date. Borrowings rose to about $109&ndash;110M from $19M. About 9.0M new shares were issued for the deal, roughly 20% dilution. The stock is also at a 52-week high, not beaten down.</div>\n<p class=\"note\">Options data not fetched: chain pages (Yahoo, CBOE, TradingView, OptionCharts) returned no quotes this morning. Nearest ~6-week listed expiry is Jan 15, 2027 (42 days); strikes are in $1 steps around the price. The next earnings date (early March) falls after that expiry.</p>\n<h2>Other cheap names that reported</h2>\n<div class=\"tablewrap\"><table><tr><th>Ticker</th><th>Why it failed</th></tr>\n<tr><td>S (SentinelOne)</td><td>Revenue $314.7M, +22%; guidance raised; $300M buyback. <span class=\"up\">+9.9% to $29.20</span> pre-market, so above the $20 band (closed $26.58); GAAP still loss-making.</td></tr>\n<tr><td>PATH (UiPath)</td><td>Revenue $461M, +12%; Q4 guide $502&ndash;507M with FX and macro caution. <span class=\"down\">About -12%</span> after hours.</td></tr>\n<tr><td>PD (PagerDuty)</td><td>Revenue $126.0M, +1.2%; FY guide raised. <span class=\"up\">About +12%</span> after hours, but growth is far too slow.</td></tr>\n<tr><td>CHPT (ChargePoint)</td><td>Revenue $120.7M, +14%; first positive adj. EBITDA ($1.3M); GAAP net loss $25.2M; debt about $233M; Q4 guide $110&ndash;120M; market cap about $240M.</td></tr>\n<tr><td>WLTH (Wealthfront)</td><td>Revenue $94.0M, +1%; adj. EBITDA -16%; profitable with no debt, but no growth.</td></tr>\n<tr><td>CURV (Torrid)</td><td>Net sales -6.6%, below its own guidance; net loss; stockholders' deficit; market cap below $300M.</td></tr>\n<tr><td>ZUMZ (Zumiez)</td><td>Net sales -6.7%, comps -6.0%; Q4-to-date comps -10.6%.</td></tr>\n</table></div>\n<h2>Larger movers and macro</h2>\n<p>Pre-market: Guidewire <span class=\"down\">-11% to $134.49</span> (Q2 guide below consensus), Veeva <span class=\"down\">-8.4%</span>, Docusign <span class=\"up\">+8.6%</span> (FY guide raised), Ulta and Samsara <span class=\"up\">+1.3%</span>. Nasdaq-100 (QQQ) about <span class=\"down\">-1.5%</span> before the bell. The November jobs report was due at 8:30am ET (consensus about +80k); an early headline showed -6,000 jobs with unemployment at 4.0%, not yet verified here. Markets price about a 91% chance of a 25bp Fed <b>hike</b> on Dec 9; the 10-year yield is about 5.06% and bitcoin fell about 12% on Thursday.</p>\n<p class=\"note\">Option quotes before 9:30am ET are stale; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "Smith & Wesson Q2 FY2027 press release (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001092796/000119312526486945/swbi-ex99_1.htm"
+    },
+    {
+     "title": "Smith & Wesson Q2 earnings call transcript (Investing.com)",
+     "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-smith--wesson-tops-q2-2026-estimates-shares-jump-93CH-5065652"
+    },
+    {
+     "title": "SWBI Q2 FY2027 vs estimates (GuruFocus)",
+     "url": "https://www.gurufocus.com/news/9238554/smith-wesson-swbi-q2-fy2027-earnings-revenue-of-1518m-beats-estimates-gaap-eps-of-008-misses-nongaap-eps-of-015-beats"
+    },
+    {
+     "title": "SWBI quote and pre-market (Yahoo Finance)",
+     "url": "https://uk.finance.yahoo.com/quote/SWBI/options"
+    },
+    {
+     "title": "SWBI option expirations (TipRanks)",
+     "url": "https://www.tipranks.com/stocks/swbi/options-chain"
+    },
+    {
+     "title": "ChargePoint Q3 FY2027 press release (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001777393/000162828026077081/chpt8-kerfy2027q3exx991.htm"
+    },
+    {
+     "title": "Wealthfront Q3 FY2027 press release (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001524566/000162828026077077/q327earningsrelease.htm"
+    },
+    {
+     "title": "Torrid Q3 2026 press release (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001792781/000179278126000045/q32026earningsrelease.htm"
+    },
+    {
+     "title": "Zumiez Q3 2026 press release (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001318008/000117184326007891/exh_991.htm"
+    },
+    {
+     "title": "Stock market today, Dec 3, 2026 (StockTitan)",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026"
+    },
+    {
+     "title": "SentinelOne after hours (StockMarketWatch)",
+     "url": "https://stockmarketwatch.com/stock/S/afterhours"
+    },
+    {
+     "title": "Pre-market brief, Dec 4, 2026 (Unusual Whales)",
+     "url": "https://unusualwhales.com/news/premarket-brief-stocks-guidewire-docusign-veeva-2026-12-04"
+    },
+    {
+     "title": "The Close, Dec 3, 2026 (The Weekend Spread)",
+     "url": "https://theweekendspread.substack.com/p/the-close-thursday-december-3-2026"
+    },
+    {
+     "title": "Earnings calendar, after close Dec 3 (Earnings Whispers)",
+     "url": "https://www.earningswhispers.com/calendar/20261203/3"
+    }
+   ]
+  },
+  {
    "date": "2026-12-03",
    "headline": "No qualifiers: Netskope's +27% beat is above $20 and still loss-making; C3.ai pulls guidance",
    "summary": "No cheap name cleared the screen. Netskope grew revenue and ARR 27% and beat its own guidance, but trades near $31 after hours and is still unprofitable. C3.ai fell about 18% after withdrawing guidance, while Snowflake and Five Below rose and Salesforce fell in a weak pre-market.",
