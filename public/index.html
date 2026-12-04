@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Astra Capital Research</title>
-<meta name="description" content="Daily pre-market earnings screen: low-priced stocks with strong fundamentals among companies that just reported.">
+<meta name="description" content="Daily pre-market earnings screen: stocks with strong fundamentals among companies that just reported, under $20 and at any price.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f2a4a'/%3E%3Cpath d='M16 6l3 7h7l-5.6 4.3L22.5 25 16 20.4 9.5 25l2.1-7.7L6 13h7z' fill='%23e8b64c'/%3E%3C/svg%3E">
 <style>
 :root{
@@ -78,6 +78,11 @@ aside li small{display:block;color:var(--muted);font-size:.8rem;line-height:1.35
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:.82rem}
 footer .wrap{padding-top:22px;padding-bottom:30px}
 .empty{color:var(--muted)}
+.tabs{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:0 0 18px;background:var(--bg)}
+.tabs a{padding:7px 16px;font-size:.9rem;font-weight:600;text-decoration:none;color:var(--muted)}
+.tabs a+a{border-left:1px solid var(--line)}
+.tabs a:hover{color:var(--ink)}
+.tabs a.on{background:var(--brand);color:var(--surface)}
 </style>
 </head>
 <body>
@@ -101,7 +106,7 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
       <div class="cal" id="cal"></div>
       <div class="about">
         <h4>Method</h4>
-        Each trading morning we review companies that reported since the prior session, focusing on shares under ~$20 with liquid options, and keep only those showing roughly 20%+ revenue growth, profitability or improving margins, and strong guidance.
+        Each trading morning we review companies that reported since the prior session and keep only those showing roughly 20%+ revenue growth, profitability or improving margins, and strong guidance. Two screens: <b>Under $20</b> (low-priced shares with liquid options) and <b>All</b> (the strongest names at any price).
       </div>
     </aside>
   </div>
@@ -115,7 +120,13 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
 
 <script>
 (function(){
-  var reports = [];
+  var allReports = [], reports = [], screen = 'under20';
+  function scr(r){ return r.screen==='all' ? 'all' : 'under20'; }
+  function base(){ return screen==='all' ? '#/all/' : '#/'; }
+  function tabs(){
+    return '<nav class="tabs" aria-label="Screen"><a href="#/"'+(screen==='under20'?' class="on"':'')+'>Under $20</a>'+
+           '<a href="#/all"'+(screen==='all'?' class="on"':'')+'>All</a></nav>';
+  }
   var $r = document.getElementById('report'), $a = document.getElementById('archive');
   document.getElementById('yr').textContent = new Date().getFullYear();
 
@@ -148,7 +159,7 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
     for(var k=0;k<first;k++) h+='<span></span>';
     for(var d=1; d<=days; d++){
       var key = y+'-'+pad(m+1)+'-'+pad(d), r = have[key];
-      h += r ? '<a href="#/'+key+'" title="'+esc(r.headline||'')+'"'+(key===calActive?' class="active"':'')+'>'+d+'</a>' : '<span class="day">'+d+'</span>';
+      h += r ? '<a href="'+base()+key+'" title="'+esc(r.headline||'')+'"'+(key===calActive?' class="active"':'')+'>'+d+'</a>' : '<span class="day">'+d+'</span>';
     }
     $c.innerHTML = h+'</div><div class="cal-note">'+archived.length+' archived report'+(archived.length===1?'':'s')+'. Highlighted days open the report.</div>';
     Array.prototype.forEach.call($c.querySelectorAll('button[data-step]'), function(b){
@@ -161,7 +172,7 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
     if(active && reports.slice(RECENT).some(function(r){return r.date===active;})) calMonth = ym(active);
     renderCal();
     $a.innerHTML = reports.slice(0, RECENT).map(function(r){
-      return '<li><a href="#/'+r.date+'"'+(r.date===active?' class="active"':'')+'>'+shortDate(r.date)+
+      return '<li><a href="'+base()+r.date+'"'+(r.date===active?' class="active"':'')+'>'+shortDate(r.date)+
              '<small>'+esc(r.headline||'')+'</small></a></li>';
     }).join('') || '<li class="empty">No reports yet.</li>';
   }
@@ -169,7 +180,7 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
   function renderAbout(){
     renderArchive(null);
     $r.innerHTML = '<div class="kicker">About</div><h1>Astra Capital Research</h1>'+
-      '<p>A daily pre-market screen of companies that reported earnings since the previous session. The focus is low-priced shares (roughly under $20) with actively traded options, filtered for strong fundamentals:</p>'+
+      '<p>A daily pre-market screen of companies that reported earnings since the previous session. It runs as two screens: <b>Under $20</b>, focused on low-priced shares with actively traded options, and <b>All</b>, the strongest names at any share price. Both use the same fundamentals filter:</p>'+
       '<ul><li>Revenue growth of roughly 20%+ year over year, or clearly accelerating</li><li>Profitable, or with clearly improving margins / EBITDA</li><li>A beat on revenue and/or EPS, with raised or strong guidance</li><li>Healthy cash flow and manageable debt</li></ul>'+
       '<p>Each report lists any finalists with key numbers and red flags, plus notable names that failed the filter and why. Reports often find nothing that qualifies, and that is reported plainly.</p>'+
       '<p class="note">Option quotes before 9:30am ET are stale, and implied volatility typically falls after earnings. This site is research only and not investment advice.</p>';
@@ -177,10 +188,10 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
   }
 
   function renderReport(date){
-    if(!reports.length){ $r.innerHTML='<p class="empty">No reports published yet.</p>'; renderArchive(null); return; }
+    if(!reports.length){ $r.innerHTML=tabs()+'<p class="empty">'+(screen==='all'?'No “All” report yet. The first one publishes with the next morning screen.':'No reports published yet.')+'</p>'; renderArchive(null); return; }
     var r = reports.find(function(x){return x.date===date;}) || reports[0];
     renderArchive(r.date);
-    $r.innerHTML = '<div class="kicker">Pre-market earnings screen</div>'+
+    $r.innerHTML = tabs()+'<div class="kicker">Pre-market earnings screen · '+(screen==='all'?'All prices':'Under $20')+'</div>'+
       '<h1>'+esc(r.headline||'Daily screen')+'</h1>'+
       '<div class="meta">'+fmtDate(r.date)+'</div>'+
       (r.summary?'<p class="summary">'+esc(r.summary)+'</p>':'')+
@@ -193,11 +204,15 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
 
   function route(){
     var h = location.hash.replace(/^#\/?/,'');
-    if(h==='about') renderAbout(); else renderReport(h);
+    if(h==='about'){ screen='under20'; reports=allReports.filter(function(r){return scr(r)==='under20';}); renderAbout(); return; }
+    var m = h.match(/^all(?:\/(.*))?$/);
+    if(m){ screen='all'; h=m[1]||''; } else screen='under20';
+    reports = allReports.filter(function(r){return scr(r)===screen;});
+    renderReport(h);
   }
 
   fetch('reports.json',{cache:'no-cache'}).then(function(res){return res.json();}).then(function(data){
-    reports = (data.reports||[]).slice().sort(function(a,b){return a.date<b.date?1:-1;});
+    allReports = (data.reports||[]).slice().sort(function(a,b){return a.date<b.date?1:-1;});
     route();
   }).catch(function(){ $r.innerHTML='<p class="empty">Could not load reports.</p>'; });
   window.addEventListener('hashchange', route);
