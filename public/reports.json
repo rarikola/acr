@@ -1,6 +1,88 @@
 {
  "reports": [
   {
+   "date": "2026-12-07",
+   "screen": "under20",
+   "headline": "No qualifiers: a near-empty Monday window, and Hello Group's revenue fell 9%",
+   "summary": "Friday after the close and Monday before the open produced almost no earnings. The one sizable sub-$20 reporter, Hello Group (MOMO), posted a 9% revenue decline and guided lower, so it fails. No finalists today.",
+   "html": "<h2>Finalists</h2><p>None today. No sub-$20 name that reported in the window cleared the bar of roughly 20%+ revenue growth with profitability and a beat.</p><p>The reporting window (Friday after the close through Monday before the open) was nearly empty. Friday had no notable after-close reports; the Thursday-evening software names (SentinelOne, DocuSign, Guidewire, Veeva, ServiceTitan) were already covered in the Dec 4 reports. Monday pre-market had only a handful of small reporters. Toll Brothers (TOL) reports after today's close and Star Group (SGU) also reports after the close; Designer Brands (DBI) and GameStop (GME) report Tuesday, so none of them is in this window.</p><h2>Reported but failed</h2><div class=\"tablewrap\"><table><tr><th>Ticker</th><th>Why it failed</th></tr><tr><td>MOMO (Hello Group)</td><td>Q3 revenue -9.0% YoY to US$359.5M; non-GAAP net income RMB282.3M vs RMB404.5M a year ago; Q4 guide is a 13-17% revenue decline.</td></tr><tr><td>TORO (Toro Corp)</td><td>Micro-cap shipping company (Q3 net income $1.6M), well below the ~$300M market-cap floor, no liquid options.</td></tr><tr><td>COE (51Talk)</td><td>Listed for Monday pre-market, but no Q3 2026 release could be found; it has been loss-making and sits near the size floor.</td></tr></table></div><h2>Macro</h2><p>Nasdaq-heavy names weak pre-market (QQQ about -1%, SPY about -0.3%, Dow flat to up) after Friday's tech sell-off, when Nvidia fell sharply on an internal-controls disclosure and a delayed 10-Q. Futures are also digesting Trump's call for a \"giant\" Fed rate cut ahead of the Fed decision, after a softer jobs report. Tesla said it ended merger talks with SpaceX. Modexus Solutions (MOD, formerly Modine) is up roughly 40-47% pre-market on reported Samsung takeover talks, a deal story, not earnings.</p><p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "Hello Group Q3 2026 results (Yahoo Finance / PR Newswire)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/hello-group-inc-announces-unaudited-083900563.html"
+    },
+    {
+     "title": "Toro Corp Q3 2026 results (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/07/3416368/0/en/toro-corp-reports-net-income-of-1-6-million-for-the-three-months-ended-september-30-2026-and-2-7-million-for-the-nine-months-ended-september-30-2026.html"
+    },
+    {
+     "title": "Earnings calendar, week of Dec 7 (Stock Titan)",
+     "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026"
+    },
+    {
+     "title": "December 2026 earnings calendar (Tickzen)",
+     "url": "https://tickzen.app/stock-analysis/earnings-calendar/december-2026"
+    },
+    {
+     "title": "Pre-market brief, Dec 7 (Unusual Whales)",
+     "url": "https://unusualwhales.com/news/premarket-brief-stocks-futures-2026-12-07"
+    },
+    {
+     "title": "Market news, Friday evening Dec 4 (Everhint)",
+     "url": "https://www.everhint.com/stock-market-news-december-04-2026-friday-evening-last-12-hours-pacific-time/"
+    },
+    {
+     "title": "Stock market today, Dec 7 (Benzinga)",
+     "url": "https://www.benzinga.com/markets/equities/26/12/63904945/stock-market-today-dow-sp-500-futures-mixed-after-trump-calls-for-a-giant-fed-rate-cut-mod-rgti-tol-in-focus"
+    },
+    {
+     "title": "Designer Brands Q3 date (Finviz)",
+     "url": "https://finviz.com/news/423802/designer-brands-inc-announces-third-quarter-2026-earnings-release-date"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "screen": "all",
+   "headline": "No $20+ qualifiers: no notable reports Friday evening or Monday morning",
+   "summary": "No verified $20+ company with liquid options reported between Friday's close and Monday's open. Monday's big pre-market mover, Modexus (MOD), is moving on takeover reports, not earnings. No finalists today.",
+   "html": "<h2>Finalists</h2><p>None today. The window had no $20+ reporter to rank.</p><p>The reporting window (Friday after the close through Monday before the open) was nearly empty. Friday had no notable after-close reports; the Thursday-evening software names (SentinelOne, DocuSign, Guidewire, Veeva, ServiceTitan) were already covered in the Dec 4 reports. Monday pre-market had only a handful of small reporters. Toll Brothers (TOL) reports after today's close and Star Group (SGU) also reports after the close; Designer Brands (DBI) and GameStop (GME) report Tuesday, so none of them is in this window.</p><h2>Reported but failed</h2><div class=\"tablewrap\"><table><tr><th>Ticker</th><th>Why it failed</th></tr><tr><td>No $20+ reporters</td><td>No company priced $20+ with liquid options reported in the window that could be verified. Caleres (CAL) was listed for Monday on one calendar, but it reported Dec 3 (revenue and EPS missed).</td></tr></table></div><h2>Macro</h2><p>Nasdaq-heavy names weak pre-market (QQQ about -1%, SPY about -0.3%, Dow flat to up) after Friday's tech sell-off, when Nvidia fell sharply on an internal-controls disclosure and a delayed 10-Q. Futures are also digesting Trump's call for a \"giant\" Fed rate cut ahead of the Fed decision, after a softer jobs report. Tesla said it ended merger talks with SpaceX. Modexus Solutions (MOD, formerly Modine) is up roughly 40-47% pre-market on reported Samsung takeover talks, a deal story, not earnings.</p><p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "Hello Group Q3 2026 results (Yahoo Finance / PR Newswire)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/hello-group-inc-announces-unaudited-083900563.html"
+    },
+    {
+     "title": "Toro Corp Q3 2026 results (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/07/3416368/0/en/toro-corp-reports-net-income-of-1-6-million-for-the-three-months-ended-september-30-2026-and-2-7-million-for-the-nine-months-ended-september-30-2026.html"
+    },
+    {
+     "title": "Earnings calendar, week of Dec 7 (Stock Titan)",
+     "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026"
+    },
+    {
+     "title": "December 2026 earnings calendar (Tickzen)",
+     "url": "https://tickzen.app/stock-analysis/earnings-calendar/december-2026"
+    },
+    {
+     "title": "Pre-market brief, Dec 7 (Unusual Whales)",
+     "url": "https://unusualwhales.com/news/premarket-brief-stocks-futures-2026-12-07"
+    },
+    {
+     "title": "Market news, Friday evening Dec 4 (Everhint)",
+     "url": "https://www.everhint.com/stock-market-news-december-04-2026-friday-evening-last-12-hours-pacific-time/"
+    },
+    {
+     "title": "Stock market today, Dec 7 (Benzinga)",
+     "url": "https://www.benzinga.com/markets/equities/26/12/63904945/stock-market-today-dow-sp-500-futures-mixed-after-trump-calls-for-a-giant-fed-rate-cut-mod-rgti-tol-in-focus"
+    },
+    {
+     "title": "Designer Brands Q3 date (Finviz)",
+     "url": "https://finviz.com/news/423802/designer-brands-inc-announces-third-quarter-2026-earnings-release-date"
+    }
+   ]
+  },
+  {
    "date": "2026-12-04",
    "screen": "all",
    "headline": "Samsara and SentinelOne clear the $20+ screen; Argan's 64% growth misses on a shrinking backlog",
