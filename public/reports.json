@@ -1,6 +1,104 @@
 {
  "reports": [
   {
+   "date": "2026-12-08",
+   "screen": "under20",
+   "headline": "No Under $20 qualifiers: Designer Brands and Yext reported flat sales",
+   "summary": "Only two sub-$20 names with liquid options reported between Monday's close and Tuesday's open. Designer Brands (sales +0.4%, guidance cut) and Yext (revenue flat, take-private proposal pending) both failed the 20% growth bar. No finalists today.",
+   "html": "<h2>Finalists</h2><p>None today. Only two sub-$20 names with liquid options reported in the window, and neither is growing.</p><p>The window (Monday after the close through Tuesday before the open) was dominated by mid and large caps: Toll Brothers Monday evening, then AutoZone, Sunbelt Rentals, SailPoint, Ollie's, Academy Sports, Core &amp; Main, THOR, Korn Ferry, UNFI and others this morning. Those are covered in the $20+ report.</p><h2>Reported but failed</h2><div class=\"tablewrap\"><table><tr><th>Ticker</th><th>Why it failed</th></tr><tr><td>DBI (Designer Brands)</td><td>Net sales +0.4% to $755.4M, comps -1.9%, adj. EPS $0.31 vs $0.38 a year ago; full-year sales guidance cut to flat to -1%.</td></tr><tr><td>YEXT (Yext)</td><td>Revenue $111.8M, flat YoY; ARR flat at $442.4M. Margins and non-GAAP EPS improved ($0.21 vs $0.14), but no growth. CEO has a non-binding take-private proposal on the table, so the stock trades on deal news.</td></tr></table></div><p class=\"note\">Also reported but not screened: CBAT, ANTA and AURE (small or thinly traded). GameStop (GME) reports after today's close, outside this window.</p><h2>Macro</h2><p>Futures firmer pre-market (SPY about +0.4%, QQQ about +0.7%, Dow and Russell about +0.2%) as chip stocks claw back recent losses. Bank of America closed Monday at a 52-week closing low. Homebuilders are in focus after Toll Brothers cited a sharp rise in mortgage rates during its quarter.</p><p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "Designer Brands Q3 2026 results (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001319947/000131994726000054/q320268-kex991pressrelease.htm"
+    },
+    {
+     "title": "Yext Q3 FY27 results (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001614178/000162828026077810/ex991q3fy27earningsrelease.htm"
+    },
+    {
+     "title": "Companies reporting before the open, Dec 8 (Earnings Whispers)",
+     "url": "https://www.earningswhispers.com/calendar/20261208/1"
+    },
+    {
+     "title": "Companies reporting after the close, Dec 7 (Earnings Whispers)",
+     "url": "https://www.earningswhispers.com/calendar/20261207/3"
+    },
+    {
+     "title": "Pre-market brief, Dec 8: Toll Brothers, AutoZone, Sunbelt (Unusual Whales)",
+     "url": "https://unusualwhales.com/news/premarket-brief-stocks-toll-brothers-autozone-2026-12-08"
+    },
+    {
+     "title": "Stock market today, Dec 8 (CoinCodex)",
+     "url": "https://coincodex.com/article/96623/stock-market-today-dow-sp-500-nasdaq-futures-climb-as-chip-stocks-claw-back-losses"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "screen": "all",
+   "headline": "No $20+ qualifiers: SailPoint the closest call, Toll Brothers slides",
+   "summary": "A busy morning of mid and large caps produced no qualifier. SailPoint grew revenue 17% with SaaS ARR up 37%, but the print was in line with slipping margins, so it is a near-miss. Toll Brothers fell about 6% on weaker orders; AutoZone, Sunbelt, Ollie's and Academy were solid but grew under 15%.",
+   "html": "<h2>Finalists</h2><p>None today. No $20+ reporter combined 15%+ growth with a clear beat and a real guidance raise.</p><h2>Near-miss</h2><div class=\"card\"><p><span class=\"tk\">SAIL</span> SailPoint, Inc. &middot; ~$24.02 pre-market (<span class=\"up\">+1.9%</span>)</p><p><b>Numbers:</b> Fiscal Q3 revenue $328.6M, +17% YoY (consensus ~$328.4M, essentially in line). Total ARR $1.30B, +25%; SaaS ARR $916M, +37%; AI-driven ARR above $120M. Adj. operating income $62.2M (18.9% margin vs 19.8% a year ago); adj. EPS $0.08, flat YoY. GAAP EPS -$0.09 vs -$0.08 expected. FCF $46.8M (14.2% margin vs 17.4%). No debt; $368M cash.</p><p><b>Guidance:</b> FY27 adj. operating income raised to $245-246M (from $239-244M); revenue range narrowed with the midpoint unchanged at $1.27B; Q4 revenue $350.5-354.5M (+19-20%).</p><p><b>Why it fell short:</b> ARR growth is strong and SaaS ARR is accelerating, but the quarter was an in-line print, not a beat: revenue matched, GAAP loss widened and missed, adjusted margin and FCF margin both slipped YoY, and the revenue outlook was not raised. Muted pre-market reaction. Worth watching if Q4 confirms the ARR trend.</p></div><h2>Reported but failed</h2><div class=\"tablewrap\"><table><tr><th>Ticker</th><th>Why it failed</th></tr><tr><td>TOL (Toll Brothers)</td><td>EPS $4.11 vs $4.58 a year ago; net signed contracts $2.11B vs $2.53B; management cited a sharp slowdown in buyer demand. About -6.3% pre-market (~$135.49).</td></tr><tr><td>AZO (AutoZone)</td><td>Fiscal Q1 EPS $37.51; total same-store sales +3.7%. Solid, but mid-single-digit growth. About +2.6% pre-market.</td></tr><tr><td>SUNB (Sunbelt Rentals)</td><td>Revenue +12.8% to a record $3.34B with full-year guidance raised: good quarter, but under the 15% bar. About +1.8% pre-market (~$82.11).</td></tr><tr><td>OLLI (Ollie's)</td><td>Net sales +10.8% (mostly new stores; comps +1.1%), adj. EPS $0.80 vs $0.75, gross margin down 40 bp; small guidance raise. Under the growth bar.</td></tr><tr><td>ASO (Academy Sports)</td><td>Net sales +4.4%, comps +0.5%, adj. EPS +13%; guidance raised. Low growth.</td></tr><tr><td>CNM (Core &amp; Main)</td><td>Net sales +3.1%, mainly price and acquisitions; adj. EBITDA down slightly; guidance reaffirmed (pre-announced in November).</td></tr><tr><td>KFY (Korn Ferry)</td><td>Adj. EPS $1.42, +7%; YoY revenue comparison distorted by the AMS acquisition, so not organic growth.</td></tr><tr><td>UNFI (United Natural Foods)</td><td>Net sales -0.8%; adj. EPS +45% helped by cost work; guidance only reaffirmed.</td></tr><tr><td>THO (THOR Industries)</td><td>Net sales -11%, gross margin down 170 bp, EPS $0.03 vs $0.41.</td></tr><tr><td>ODC (Oil-Dri)</td><td>Net sales +6%, gross margin down to 27.2% from 29.5%, EPS -11%.</td></tr></table></div><p class=\"note\">Brady (BRC), John Wiley (WLY), G-III (GIII) and Star Group (SGU) also reported; their releases were not verified this run. Synopsys, Casey's, Navan, AeroVironment and Braze report after today's close and will be in tomorrow's screen.</p><h2>Macro</h2><p>Futures firmer pre-market (SPY about +0.4%, QQQ about +0.7%, Dow and Russell about +0.2%) as chip stocks claw back recent losses. Bank of America closed Monday at a 52-week closing low. Homebuilders are in focus after Toll Brothers cited a sharp rise in mortgage rates during its quarter.</p><p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "SailPoint Q3 FY27 results (SEC 8-K Ex. 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2030781/000162828026077803/sailpointinc-20261031x991x.htm"
+    },
+    {
+     "title": "SailPoint guidance prior vs new (Panabee)",
+     "url": "https://www.panabee.com/news/sailpoint-earnings-q3-2027"
+    },
+    {
+     "title": "SailPoint vs estimates (GuruFocus)",
+     "url": "https://www.gurufocus.com/news/9244578/sailpoint-inc-sail-q3-fy2027-earnings-revenue-of-3286m-beats-estimate-eps-of-009-misses-estimate"
+    },
+    {
+     "title": "Pre-market brief, Dec 8: Toll Brothers, AutoZone, Sunbelt (Unusual Whales)",
+     "url": "https://unusualwhales.com/news/premarket-brief-stocks-toll-brothers-autozone-2026-12-08"
+    },
+    {
+     "title": "Ollie's Q3 FY2026 results (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001639300/000114036126047283/ef20087253_ex99-1.htm"
+    },
+    {
+     "title": "Academy Sports Q3 FY2026 results (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001817358/000181735826000160/exhibit991pressreleaseq320.htm"
+    },
+    {
+     "title": "Core & Main Q3 FY2026 results (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001856525/000185652526000099/cnmq32026earningspressrele.htm"
+    },
+    {
+     "title": "Korn Ferry Q2 FY27 results (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000056679/000005667926000042/kfy-20261031xex991q2fy27seq.htm"
+    },
+    {
+     "title": "UNFI Q1 FY27 results (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000037/unfi1q27-earningsrelease.htm"
+    },
+    {
+     "title": "THOR Q1 FY27 results (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000730263/000073026326000038/thoq1fy27-earningsrelease.htm"
+    },
+    {
+     "title": "Oil-Dri Q1 FY27 results (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000074046/000162828026077706/odcf27q1ex991-earningsrele.htm"
+    },
+    {
+     "title": "Companies reporting before the open, Dec 8 (Earnings Whispers)",
+     "url": "https://www.earningswhispers.com/calendar/20261208/1"
+    },
+    {
+     "title": "Companies reporting after the close, Dec 7 (Earnings Whispers)",
+     "url": "https://www.earningswhispers.com/calendar/20261207/3"
+    },
+    {
+     "title": "Stock market today, Dec 8 (CoinCodex)",
+     "url": "https://coincodex.com/article/96623/stock-market-today-dow-sp-500-nasdaq-futures-climb-as-chip-stocks-claw-back-losses"
+    }
+   ]
+  },
+  {
    "date": "2026-12-07",
    "screen": "under20",
    "headline": "No qualifiers: a near-empty Monday window, and Hello Group's revenue fell 9%",
