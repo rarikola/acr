@@ -1,6 +1,100 @@
 {
  "reports": [
   {
+   "date": "2026-12-09",
+   "screen": "under20",
+   "headline": "No under-$20 qualifiers: Cognyte (+12.5%) and Mama's Creations (+14%) fall short of the 20% bar",
+   "summary": "A thin under-$20 slate after Tuesday's close and this morning. Cognyte grew 12.5% with sharply higher profits and no debt but kept its outlook midpoint; Mama's Creations grew 14% but swung to a loss on margin pressure. Market waits on the Fed decision at 2 p.m.",
+   "html": "<h2>Finalists</h2><p>No qualifiers today. Nothing in the under-$20 pool that reported Tuesday after the close or this morning cleared the 20%+ growth bar with clean profitability.</p><h2>Reported but failed</h2><div class=\"tablewrap\"><table><tr><th>Ticker</th><th>Why it failed</th></tr><tr><td><span class=\"tk\">CGNT</span></td><td>Cognyte: revenue +12.5% to $113.3M, op income up sharply, no debt, but growth below 20% and FY guide midpoint unchanged (~12%); operating cash flow negative.</td></tr><tr><td><span class=\"tk\">MAMA</span></td><td>Mama's Creations: revenue +14% but gross margin fell to 15.1% from 23.6%, swung to a net loss and negative adj. EBITDA.</td></tr><tr><td><span class=\"tk\">WOOF</span></td><td>Petco: net sales -0.3%, outlook cut; <span class=\"down\">about -19%</span> pre-market.</td></tr><tr><td><span class=\"tk\">PLAB</span></td><td>Photronics: revenue +2.1%, GAAP EPS $0.33 vs $1.07 a year ago; <span class=\"down\">about -16%</span>.</td></tr><tr><td><span class=\"tk\">GLOO</span></td><td>Gloo: big revenue beat ($60.7M vs $44.9M est.) and raised outlook, but a ~$3 stock with GAAP losses; below the universe bar.</td></tr><tr><td><span class=\"tk\">MIND</span></td><td>MIND Technology: revenue $2.8M vs $6.0M est., a miss.</td></tr><tr><td><span class=\"tk\">ASPN</span></td><td>Aspen Aerogels (not earnings): 11M-share offering at $4.10; <span class=\"down\">about -13%</span>.</td></tr></table></div><h2>Macro</h2><p>Futures slightly lower (SPY about -0.3%, QQQ about -0.5%) ahead of the Fed decision at 2:00 p.m. ET, where a quarter-point <b>hike</b> is widely expected. Chips were weak early (ASML about -3%); Nvidia's delayed 10-Q is still pending. Broadcom and Adobe report after the close; November CPI is due Thursday 8:30 a.m. ET.</p><p class=\"note\">Also reported (small or no results found): 17 Education (YQ), Veru, Barnes &amp; Noble Education, AstroNova, Perma-Pipe, Nutriband, U.S. Gold.</p><p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "Stock Titan: Stock Market Today Live, Dec 9 2026",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+    },
+    {
+     "title": "Earnings Whispers: After the close Dec 8",
+     "url": "https://www.earningswhispers.com/calendar/20261208/3"
+    },
+    {
+     "title": "Earnings Whispers: Before the open Dec 9",
+     "url": "https://www.earningswhispers.com/calendar/20261209/1"
+    },
+    {
+     "title": "Cognyte Q3 FYE27 press release (SEC 6-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001824814/000182481426000047/october312026earningspress.htm"
+    },
+    {
+     "title": "Mama's Creations Q3 FY27 press release (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001520358/000149315226055865/ex99-1.htm"
+    },
+    {
+     "title": "After-Hours Technology Earnings, Dec 8 2026",
+     "url": "https://analysisofficial.substack.com/p/after-hours-technology-earnings-tuesday-a32"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "screen": "all",
+   "headline": "$20+: AeroVironment, Navan and Synopsys beat and raise; AVAV ranks first on a big beat from a beaten-down base",
+   "summary": "AeroVironment beat by a wide margin (non-GAAP EPS $0.89 vs ~$0.42) with backlog +80% and a guidance raise, from a stock down ~57% YTD. Navan grew 40% and raised its FY27 revenue guide; Synopsys guided Q1 and FY27 well above consensus. Braze was excluded because of its pending Salesforce deal.",
+   "html": "<h2>Finalists</h2><div class=\"card\"><p><span class=\"tk\">AVAV</span> <b>AeroVironment</b> | pre-market ~$119 <span class=\"up\">+14%</span></p><p><b>Why it ranks #1:</b> largest beat of the day, raised guidance and a beaten-down setup (down ~57% YTD, 52-wk range $84 to $408).</p><ul><li>Fiscal Q2 revenue $549.5M, <b>+16%</b> (vs ~$510M consensus); Autonomous Systems +31%. Growth is organic (BlueHalo is in both periods).</li><li>Non-GAAP EPS $0.89 vs ~$0.42 est.; GAAP EPS $0.25 vs $(0.34) a year ago. Adj. EBITDA $80.4M (15% margin) vs $45.0M.</li><li>Bookings $1.2B (2.2x book-to-bill); funded backlog $2.0B, +80% YoY.</li><li>FY27 guidance raised: revenue $2.175B to $2.275B, non-GAAP EPS $3.50 to $3.82.</li></ul><p><b>Red flags:</b> space/cyber/directed-energy segment -10%; GAAP margin still thin; FY guide implies only ~13% growth; heavy capex; lumpy defense contract timing. Next earnings ~March (outside 6 weeks).</p></div><div class=\"card\"><p><span class=\"tk\">NAVN</span> <b>Navan</b> | pre-market ~$32.24 <span class=\"up\">+12%</span></p><p><b>Why it ranks #2:</b> fastest grower of the day with a clean beat and a meaningful raise, but GAAP is still slightly negative and the stock is at highs.</p><ul><li>Fiscal Q3 revenue $273.5M, <b>+40%</b> (vs ~$254M est.); gross booking volume +46%.</li><li>Non-GAAP EPS $0.16 vs ~$0.09 est.; non-GAAP operating margin 19% (vs 13%). GAAP net loss narrowed to $(9.5)M from $(225.4)M.</li><li>FY27 revenue guide raised to $963M to $965M (from $927M to $933M); early FY28 view of mid-30s% growth.</li></ul><p><b>Red flags:</b> Q3 free cash flow about breakeven ($(1.3)M); Q4 guide implies only ~3% non-GAAP margin (seasonal); a small acquisition closed in Q3 ($24.5M); warehouse credit lines ~$136M; stock already near its 52-week high. Next earnings ~March.</p></div><div class=\"card\"><p><span class=\"tk\">SNPS</span> <b>Synopsys</b> | pre-market ~$433.50 <span class=\"up\">+3%</span></p><p><b>Why it ranks #3:</b> highest-quality business and guidance well above consensus, but slowest growth and the richest valuation of the three; chips are weak pre-market.</p><ul><li>Fiscal Q4 revenue $2.612B, <b>+16%</b> (vs ~$2.56B est.); Ansys is now in both periods.</li><li>Non-GAAP EPS $4.42 vs ~$3.92 est.; record backlog ~$14B, up $3B+ in the quarter.</li><li>Q1 FY27 revenue guide $2.825B to $2.875B (~18% growth) vs ~$2.64B consensus; FY27 revenue $11.1B to $11.2B vs ~$10.96B, non-GAAP EPS $19.04 to $19.12 vs ~$18.80.</li><li>FY26 free cash flow ~$3.0B; debt cut to ~$10.0B from ~$13.5B.</li></ul><p><b>Red flags:</b> ~$10B debt from the Ansys deal; GAAP EPS ($0.84) far below non-GAAP due to amortization; FY27 growth guide ~14%; pre-market move smaller than the ~7.7% options implied. Next earnings ~late February (outside 6 weeks).</p></div><h2>Reported but failed</h2><div class=\"tablewrap\"><table><tr><th>Ticker</th><th>Why it failed</th></tr><tr><td><span class=\"tk\">BRZE</span></td><td>Braze: revenue +24%, FCF up, but it is under a pending Salesforce cash offer (~$47.50) and trades near the deal price; guidance suspended.</td></tr><tr><td><span class=\"tk\">CASY</span></td><td>Casey's: revenue +30% but EPS only +7.6% and EBITDA +6%; growth largely fuel and M&amp;A. Flat pre-market.</td></tr><tr><td><span class=\"tk\">CHWY</span></td><td>Chewy: net sales +8.3% (adj. EBITDA margin 6.8%, both above guide); growth below 15%. <span class=\"up\">about +11%</span>.</td></tr><tr><td><span class=\"tk\">LULU</span></td><td>Lululemon: revenue -9%, exiting footwear, FY revenue seen -7% to -8%.</td></tr><tr><td><span class=\"tk\">GME</span></td><td>GameStop: net sales -9.1% (collectibles +47%).</td></tr><tr><td><span class=\"tk\">ATEN</span></td><td>A10 Networks (not earnings): $100M share offering at $35; <span class=\"down\">about -8%</span>.</td></tr></table></div><p class=\"note\">Campbell's and J.Jill also reported this morning; low-growth names, not screened in detail.</p><h2>Macro</h2><p>Futures slightly lower (SPY about -0.3%, QQQ about -0.5%) ahead of the Fed decision at 2:00 p.m. ET, where a quarter-point <b>hike</b> is widely expected. Chips were weak early (ASML about -3%); Nvidia's delayed 10-Q is still pending. Broadcom and Adobe report after the close; November CPI is due Thursday 8:30 a.m. ET.</p><p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "Stock Titan: Stock Market Today Live, Dec 9 2026",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+    },
+    {
+     "title": "Earnings Whispers: After the close Dec 8",
+     "url": "https://www.earningswhispers.com/calendar/20261208/3"
+    },
+    {
+     "title": "Earnings Whispers: Before the open Dec 9",
+     "url": "https://www.earningswhispers.com/calendar/20261209/1"
+    },
+    {
+     "title": "AeroVironment Q2 FY27 results (SEC exhibit)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/avav-ex99d2.htm"
+    },
+    {
+     "title": "Finexus: AeroVironment after-hours move and estimates",
+     "url": "https://api.finexus.net/api/news/earnings/135185/html"
+    },
+    {
+     "title": "Navan Q3 FY27 press release (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001639723/000162828026077939/exhibit991-q327earningspre.htm"
+    },
+    {
+     "title": "GuruFocus: Navan pre-market",
+     "url": "https://www.gurufocus.com/news/9247372/why-is-navan-navn-stock-up-in-premarket-trading-today-raised-guidance"
+    },
+    {
+     "title": "Synopsys Q4 FY26 press release (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000883241/000119312526491035/d165275dex991.htm"
+    },
+    {
+     "title": "GazeWire: Synopsys guidance vs consensus",
+     "url": "https://gazewire.com/technology-innovation/semiconductors/synopsys-beats-q4-estimates-and-guides-fiscal-2027-above-consensus"
+    },
+    {
+     "title": "Unusual Whales: pre-market brief Dec 9",
+     "url": "https://unusualwhales.com/news/premarket-brief-stocks-synopsys-caseys-2026-12-09"
+    },
+    {
+     "title": "Braze Q3 FY27 press release (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001676238/000167623826000047/a20261031-brazeincxq327ear.htm"
+    },
+    {
+     "title": "Longbridge: Braze results and Salesforce deal",
+     "url": "https://longbridge.com/en/news/308127207"
+    },
+    {
+     "title": "Casey's Q2 FY27 press release (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000726958/000072695826000093/q2fy2027earningspressrelea.htm"
+    }
+   ]
+  },
+  {
    "date": "2026-12-08",
    "screen": "under20",
    "headline": "No Under $20 qualifiers: Designer Brands and Yext reported flat sales",

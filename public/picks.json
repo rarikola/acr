@@ -91,6 +91,36 @@
    "premarket_ref": 29.2,
    "report": "/#/all/2026-12-04",
    "note": "[All] Revenue +22%, beat, raised FY27 guidance, FCF up, $300M buyback"
+  },
+  {
+   "id": "2026-12-09-AVAV",
+   "date": "2026-12-09",
+   "symbol": "AVAV",
+   "name": "AeroVironment, Inc.",
+   "direction": "long",
+   "premarket_ref": 119.25,
+   "report": "/#/all/2026-12-09",
+   "note": "[All] Rev +16% beat, non-GAAP EPS $0.89 vs $0.42 est, backlog +80%, FY27 guide raised"
+  },
+  {
+   "id": "2026-12-09-NAVN",
+   "date": "2026-12-09",
+   "symbol": "NAVN",
+   "name": "Navan, Inc.",
+   "direction": "long",
+   "premarket_ref": 32.24,
+   "report": "/#/all/2026-12-09",
+   "note": "[All] Rev +40% beat, FY27 revenue guide raised to $963-965M, non-GAAP margin 19%"
+  },
+  {
+   "id": "2026-12-09-SNPS",
+   "date": "2026-12-09",
+   "symbol": "SNPS",
+   "name": "Synopsys, Inc.",
+   "direction": "long",
+   "premarket_ref": 433.5,
+   "report": "/#/all/2026-12-09",
+   "note": "[All] Rev +16% beat, Q1/FY27 guide above consensus, record $14B backlog"
   }
  ]
 }
