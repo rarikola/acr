@@ -121,6 +121,36 @@
    "premarket_ref": 433.5,
    "report": "/#/all/2026-12-09",
    "note": "[All] Rev +16% beat, Q1/FY27 guide above consensus, record $14B backlog"
+  },
+  {
+   "id": "2026-12-10-AVGO",
+   "date": "2026-12-10",
+   "symbol": "AVGO",
+   "name": "Broadcom Inc.",
+   "direction": "long",
+   "premarket_ref": 321.64,
+   "report": "/#/all/2026-12-10",
+   "note": "[All] Revenue +97%, beat; Q1 guide ~$38.7B well above estimates; stock 36% off high"
+  },
+  {
+   "id": "2026-12-10-CIEN",
+   "date": "2026-12-10",
+   "symbol": "CIEN",
+   "name": "Ciena Corporation",
+   "direction": "long",
+   "premarket_ref": 250.5,
+   "report": "/#/all/2026-12-10",
+   "note": "[All] Revenue +33%, beat; FY27 guide raised above consensus; EPS missed; ~58% off high"
+  },
+  {
+   "id": "2026-12-10-FEIM",
+   "date": "2026-12-10",
+   "symbol": "FEIM",
+   "name": "Frequency Electronics, Inc.",
+   "direction": "long",
+   "premarket_ref": null,
+   "report": "/#/all/2026-12-10",
+   "note": "[All] Revenue +35%, EPS beat, backlog +50%, no debt"
   }
  ]
 }
