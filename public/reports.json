@@ -1,6 +1,120 @@
 {
  "reports": [
   {
+   "date": "2026-12-11",
+   "screen": "under20",
+   "headline": "No under-$20 qualifiers on a thin slate; Planet Labs grew 32% but guided Q4 below estimates",
+   "summary": "Only a handful of names reported Thursday after the close and Friday morning, and none priced under $20 cleared the 20%+ growth, beat and guidance bar. Planet Labs came closest on growth but fell 16% on a light Q4 guide. BlackBerry (Dec 17) remains on the setups list.",
+   "html": "<h2>Finalists</h2><p>None today. The overnight slate was thin (about a dozen reporters), and no name priced under $20 cleared the 20%+ growth bar together with a beat and solid guidance.</p><h2>Reported but failed this screen</h2><div class=\"card\"><span class=\"tk\">PL</span> Planet Labs: ≈$10.39 pre-market <span class=\"down\">−16%</span>. Revenue rose 32% to $107.1M with a 61% non-GAAP gross margin and $778M backlog, but the Q4 guide ($113–118M) came in below estimates, it still posts a GAAP loss ($16.8M), and year-to-date free cash flow is −$50.8M. Fails on guidance and cash burn.</div><div class=\"card\"><span class=\"tk\">MITK</span> Mitek Systems: Q4 revenue of $47.5M (+6%) beat the $44.7M estimate. The FY27 guide ($209–219M) sits above consensus, and the convertible notes and term loan are now paid off. But growth is far below 20% (FY27 guide +4–9%) and non-GAAP EPS fell 18%. Shares rose about 5.5% after hours. Live price not verified.</div><div class=\"card\"><span class=\"tk\">NX</span> Quanex: ≈$17.72 <span class=\"up\">+5%</span>. Sales rose 4.6% to $512.5M on pricing, and adjusted EPS was flat ($0.82 vs $0.83). Leverage is 2.6x with no FY27 guidance. Fails on growth.</div><div class=\"card\"><span class=\"tk\">SFIX</span> Stitch Fix: ≈$2.48 <span class=\"up\">+12–16%</span>. Beat on revenue and loss per share, but revenue fell 3.7% and it trades below the penny-stock line. Outside the universe.</div><p class=\"note\">SEALSQ (LAES) rose about 4% on a guidance update (FY26 revenue at least $28.5M), not an earnings report, and it is unprofitable.</p><h2>Macro</h2><p>Thursday was a heavy down day (SPY −2.9%, QQQ −3.2%) in the first session after Wednesday's Fed hike to 4.00–4.25% and November CPI (3.7% y/y headline, 2.9% core). Friday pre-market is calmer: SPY about +0.2%, oil down 5–6% on Iran hopes, energy names lower. Fed governors Waller and Cook speak at 2:00 and 2:15 pm ET.</p><h2>Reporting in 3–5 days: setups to watch</h2><div class=\"tablewrap\"><table><tr><th>Ticker</th><th>Price</th><th>Reports</th><th>Why it's on the list</th><th>Main risk</th></tr><tr><td><span class=\"tk\">BB</span> (repeat)</td><td>≈$10–12 (live quote not verified)</td><td>Thu Dec 17, AMC (5:30pm ET, company-confirmed)</td><td>Last quarter beat on revenue ($163.3M vs $142.6M est., +26% y/y) and EPS ($0.07 vs $0.04), and raised FY27 revenue and QNX guidance.</td><td>The Q3 revenue guide midpoint ($148.5M) sat slightly below consensus, and the Secure Communications guide was cut. Thursday's broad selloff hit small-cap tech.</td></tr></table></div><p class=\"note\">Watch list only, not tracked picks. Setups are meant to be exited before the report.</p><p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "Planet Labs Q3 FY27 release (8-K Ex. 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001836833/000119312526493171/pl-ex99_1.htm"
+    },
+    {
+     "title": "Mitek Q4 FY26 release (8-K Ex. 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000807863/000080786326000048/mitk-20260930xexx991xq426e.htm"
+    },
+    {
+     "title": "Yahoo: Mitek jumps on revenue beat and guidance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/mitek-systems-jumps-strong-revenue-221003664.html"
+    },
+    {
+     "title": "Quanex Q4 FY26 release (8-K Ex. 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001423221/000117184326007993/exh_991.htm"
+    },
+    {
+     "title": "BlackBerry to announce Q3 FY27 results on Dec 17, 2026",
+     "url": "https://investingnews.com/blackberry-to-announce-fiscal-third-quarter-2027-results-on-december-17-2026/"
+    },
+    {
+     "title": "Benzinga: Stitch Fix and 20 stocks moving premarket (Dec 11)",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64065820/why-stitch-fix-shares-are-trading-higher-by-around-12-here-are-20-stocks-moving-premarket"
+    },
+    {
+     "title": "Benzinga: RH, Planet Labs, GameStop moving lower premarket",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64068792/rh-posts-downbeat-q3-results-joins-planet-labs-gamestop-and-other-big-stocks-moving-lower-in-fridays-pre-market-session"
+    },
+    {
+     "title": "Stock Titan: Stock Market Today, Dec 11, 2026",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-11-2026"
+    },
+    {
+     "title": "Stock Titan: Stock Market Today, Dec 10, 2026",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
+    },
+    {
+     "title": "Earnings Whispers: reporting after the close Dec 10",
+     "url": "https://www.earningswhispers.com/calendar/20261210/3"
+    },
+    {
+     "title": "Atlas: Earnings next week (Dec 14–18)",
+     "url": "https://www.atlas-stocks.com/calendar/earnings/next-week"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "screen": "all",
+   "headline": "No $20+ qualifiers: Costco beat on EPS but grew 12.7%, below the 15% bar",
+   "summary": "Costco was the only large cap to report overnight. It beat on EPS ($5.66 vs $5.02), but revenue grew 12.7% and was a hair light. RH missed and cut guidance. Setups for next week: Jabil (Dec 16), Micron (Dec 17) and Carnival (Dec 18).",
+   "html": "<h2>Finalists</h2><p>None today. Costco was the only large cap to report overnight, and it misses the 15% growth bar.</p><h2>Reported but failed this screen</h2><div class=\"card\"><span class=\"tk\">COST</span> Costco: ≈$1,070 pre-market <span class=\"up\">+0.3%</span>. EPS of $5.66 beat the $5.02 estimate (vs $4.50 a year ago). Net sales rose 12.7% to $74.36B, but total revenue of $75.77B was a hair under the ≈$75.98B estimate. Comps were +11.0%, or +7.7% excluding gas and FX, so part of the growth is fuel prices. Fails on the 15% growth bar, with a premium valuation.</div><div class=\"card\"><span class=\"tk\">RH</span> RH: ≈$73.16 <span class=\"down\">−10 to −12%</span>. Revenue rose 2.9% to $909M, missing the $933M estimate. It posted a loss of $0.16 per share and cut its Q4 revenue outlook to $902–918M, below the ≈$978M estimate.</div><div class=\"card\"><span class=\"tk\">JOUT</span> Johnson Outdoors: Q4 sales fell 23% to $103.9M with a $19.7M operating loss, and it gave no guidance. FY26 sales rose only 6%. Live price not verified.</div><p class=\"note\">GameStop (GME, ≈$21.63, −13 to −14%) moved on a large at-the-market share offering, not earnings.</p><h2>Macro</h2><p>Thursday was a heavy down day (SPY −2.9%, QQQ −3.2%) in the first session after Wednesday's Fed hike to 4.00–4.25% and November CPI (3.7% y/y headline, 2.9% core). Friday pre-market is calmer: SPY about +0.2%, oil down 5–6% on Iran hopes, energy names lower. Fed governors Waller and Cook speak at 2:00 and 2:15 pm ET.</p><h2>Reporting in 3–5 days: setups to watch</h2><div class=\"tablewrap\"><table><tr><th>Ticker</th><th>Price</th><th>Reports</th><th>Why it's on the list</th><th>Main risk</th></tr><tr><td><span class=\"tk\">JBL</span> (repeat)</td><td>≈$236 (Dec 8; not re-verified after Thursday's selloff)</td><td>Wed Dec 16, BMO (company-confirmed)</td><td>FY26 ended with a fourth straight round of raised expectations, and last quarter beat the revenue midpoint by more than $1B. It lifted its FY27 AI revenue outlook to ≈$22.1B. Consensus EPS of $4.00 sits at the guide midpoint, while the whisper is $4.20. Trades ≈23% below its 200-day.</td><td>A soft Q1 margin is possible (the margin target is back-end loaded), inventory days are elevated, and AI-capex sentiment is fragile.</td></tr><tr><td><span class=\"tk\">MU</span> (repeat)</td><td>$709.77 (Dec 10 close)</td><td>Thu Dec 17, AMC (confirmed)</td><td>Guided Q1 to $61.5B revenue and $38.15 EPS (from $54.2B and $33.42 in Q4). Goldman upgraded to Buy, and Broadcom's AI print is a positive read-through. Trades ≈43% below its $1,255 52-week high.</td><td>Price targets are being cut and Bernstein downgraded. NAND spot prices have softened, and the stock fell ≈4% in Thursday's chip selloff.</td></tr><tr><td><span class=\"tk\">CCL</span></td><td>≈$29 (IG preview, Dec 4)</td><td>Fri Dec 18, BMO (company-confirmed; call 10am ET)</td><td>A long run of beats: Q3 adjusted EPS of $1.43 vs $1.36 est., after which it raised FY26 EPS guidance to ≈$2.24. Q4 consensus is ≈$0.22 vs the company's ≈$0.20 guide. Carnival does not hedge fuel, so oil falling 5–6% today is a direct tailwind (≈4¢ EPS per 10% fuel move).</td><td>The 2027 outlook is the swing factor, and past guides fell short in June and March. It carries $23.9B of debt and trades near the top of its $21.50–34 range.</td></tr></table></div><p class=\"note\">Watch list only, not tracked picks. Setups are meant to be exited before the report.</p><p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "Costco Q1 FY27 release (8-K Ex. 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000909832/000090983226000181/costex9918-k121026.htm"
+    },
+    {
+     "title": "Unusual Whales: Costco up 0.3% premarket",
+     "url": "https://unusualwhales.com/news/premarket-brief-stocks-futures-costco-2026-12-11"
+    },
+    {
+     "title": "Johnson Outdoors Q4 FY26 release (8-K Ex. 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000788329/000117184326008002/exh_991.htm"
+    },
+    {
+     "title": "Finviz/Earnings Whispers: Jabil preview",
+     "url": "https://finviz.com/news/431493/jabils-ai-boom-meets-a-skeptical-market-as-whisper-sits-at-top-of-guidance"
+    },
+    {
+     "title": "StockInvest: MU price",
+     "url": "https://stockinvest.us/stock/MU"
+    },
+    {
+     "title": "IG: Carnival Q4 earnings preview",
+     "url": "https://www.ig.com/uk/news/carnival-q4-earnings-preview-can-the-2027-outlook-keep-the-rally-alive-261204"
+    },
+    {
+     "title": "Seatrade Cruise: Carnival to report Q4 results Dec 18",
+     "url": "https://www.seatrade-cruise.com/finance-legal-regulatory/carnival-corp-to-report-q4-financial-results-dec-18"
+    },
+    {
+     "title": "Benzinga: Stitch Fix and 20 stocks moving premarket (Dec 11)",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64065820/why-stitch-fix-shares-are-trading-higher-by-around-12-here-are-20-stocks-moving-premarket"
+    },
+    {
+     "title": "Benzinga: RH, Planet Labs, GameStop moving lower premarket",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64068792/rh-posts-downbeat-q3-results-joins-planet-labs-gamestop-and-other-big-stocks-moving-lower-in-fridays-pre-market-session"
+    },
+    {
+     "title": "Stock Titan: Stock Market Today, Dec 11, 2026",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-11-2026"
+    },
+    {
+     "title": "Stock Titan: Stock Market Today, Dec 10, 2026",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
+    },
+    {
+     "title": "Earnings Whispers: reporting after the close Dec 10",
+     "url": "https://www.earningswhispers.com/calendar/20261210/3"
+    },
+    {
+     "title": "Atlas: Earnings next week (Dec 14–18)",
+     "url": "https://www.atlas-stocks.com/calendar/earnings/next-week"
+    }
+   ]
+  },
+  {
    "date": "2026-12-10",
    "screen": "under20",
    "headline": "No Under $20 qualifiers: Daktronics, Lovesac and Sportsman's all shrank; BlackBerry is the one setup to watch",
