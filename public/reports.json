@@ -1,6 +1,88 @@
 {
  "reports": [
   {
+   "date": "2026-12-14",
+   "screen": "under20",
+   "headline": "No Under $20 qualifiers: an empty Friday-to-Monday slate with only micro caps; BlackBerry stays on the setup list for Thursday",
+   "summary": "Friday after the close and Monday before the open produced no reports inside the universe. AMREP, Parks! America and Zedge are all far below the $300M floor. BlackBerry (Dec 17 AMC) remains the under-$20 setup to watch.",
+   "html": "<h2>Finalists</h2><p>None today. Friday after the close and this morning before the open had no reports inside the universe (market cap above ≈$300M with active options). The only names on the calendars were micro caps.</p>\n<h2>Reported but failed</h2><div class=\"tablewrap\"><table><tr><th>Ticker</th><th>Why it failed</th></tr>\n<tr><td><span class=\"tk\">AXR</span></td><td>AMREP, Fri AMC. Below the ≈$300M market-cap floor, with thin options.</td></tr>\n<tr><td><span class=\"tk\">PRKA</span></td><td>Parks! America, Fri AMC. A micro cap outside the universe.</td></tr>\n<tr><td><span class=\"tk\">ZDGE</span></td><td>Zedge, Mon BMO. About $35M market cap, well below the floor.</td></tr></table></div>\n<h2>Macro</h2><p>Friday was split: the S&amp;P 500 rose 0.28% and the Nasdaq gained 1.09%, while the Dow slipped 0.32%. All three still fell for the week after Thursday's 2.9% S&amp;P drop. WTI fell 5.9% to $77.10 on Iran de-escalation hopes, which lifted airlines and hit energy names. The 10-year yield eased to 4.88%. November inflation held at 3.7%, and the Fed signaled about two more hikes in 2027. This week brings PPI (Tue), retail sales (Wed) and triple witching (Fri). Oracle reports after today's close.</p>\n<h2>Reporting in 3–5 days: setups to watch</h2><div class=\"tablewrap\"><table><tr><th>Ticker</th><th>Price</th><th>Reports</th><th>Why it's on the list</th><th>Main risk</th></tr>\n<tr><td><span class=\"tk\">BB</span> (repeat)</td><td>$10.59 (Dec 11, Earnings Whispers)</td><td>Thu Dec 17, AMC (company-confirmed)</td><td>Raised full-year guidance in each of the past two quarters, to $616–636M revenue and $141–158M adj. EBITDA. Consensus EPS of $0.05 matches the top of the $0.04–0.05 guide, and the whisper is $0.06. The stock is ≈8% below its post-report high of $11.47.</td><td>Last quarter's $163.3M revenue included a ≈$22M one-time licensing deal, so a sequential revenue drop is expected. The Secure Communications outlook was trimmed.</td></tr></table></div>\n<p class=\"note\">Watch list only, not tracked picks. Setups are meant to be exited before the report.</p>\n<p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "Earnings Whispers: companies reporting after the close, Fri Dec 11, 2026",
+     "url": "https://www.earningswhispers.com/calendar/20261211/3"
+    },
+    {
+     "title": "Digrin earnings calendar, Dec 14, 2026",
+     "url": "https://www.digrin.com/stocks/earnings_calendar/2026-12-14"
+    },
+    {
+     "title": "Digrin earnings calendar, Dec 11, 2026",
+     "url": "https://www.digrin.com/stocks/earnings_calendar/2026-12-11"
+    },
+    {
+     "title": "Stockti earnings calendar, Dec 14-18, 2026",
+     "url": "https://stockti.com/earnings-calendar/dec-14-18-2026"
+    },
+    {
+     "title": "Rock & Turner: Fri, Dec 11, 2026 The Market Today",
+     "url": "https://rockandturner.substack.com/p/fri-dec-11-2026-the-market-today"
+    },
+    {
+     "title": "Finviz/Earnings Whispers: BlackBerry's QNX momentum faces a clean test",
+     "url": "https://finviz.com/news/432802/blackberrys-qnx-momentum-faces-a-clean-test-as-one-time-licensing-windfall-fades"
+    },
+    {
+     "title": "BlackBerry to announce fiscal Q3 2027 results on December 17, 2026",
+     "url": "https://finviz.com/news/429579/blackberry-to-announce-fiscal-third-quarter-2027-results-on-december-17-2026"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "screen": "all",
+   "headline": "No $20+ qualifiers: nothing in the universe reported over the weekend; Micron and Carnival lead this week's setups",
+   "summary": "No company priced at $20 or more reported between Friday's close and this morning. Oracle reports after today's close. Micron (Dec 17 AMC) and Carnival (Dec 18 BMO) remain the setups to watch, both with whisper numbers above company guidance.",
+   "html": "<h2>Finalists</h2><p>None today. No company priced at $20 or more with a market cap above ≈$300M reported between Friday's close and this morning's open. Oracle (ORCL) reports after today's close and will be screened tomorrow.</p>\n<h2>Reported but failed</h2><p>No $20+ names reported in the window. The Friday AMC and Monday BMO calendars held only micro caps (AXR, PRKA, ZDGE), all below the universe floor.</p>\n<h2>Macro</h2><p>Friday was split: the S&amp;P 500 rose 0.28% and the Nasdaq gained 1.09%, while the Dow slipped 0.32%. All three still fell for the week after Thursday's 2.9% S&amp;P drop. WTI fell 5.9% to $77.10 on Iran de-escalation hopes, which lifted airlines and hit energy names. The 10-year yield eased to 4.88%. November inflation held at 3.7%, and the Fed signaled about two more hikes in 2027. This week brings PPI (Tue), retail sales (Wed) and triple witching (Fri). Oracle reports after today's close.</p>\n<h2>Reporting in 3–5 days: setups to watch</h2><div class=\"tablewrap\"><table><tr><th>Ticker</th><th>Price</th><th>Reports</th><th>Why it's on the list</th><th>Main risk</th></tr>\n<tr><td><span class=\"tk\">MU</span> (repeat)</td><td>$709.77 (Dec 10 close; <span class=\"up\">+6.7%</span> Fri; live quote not verified)</td><td>Thu Dec 17, AMC (confirmed)</td><td>Guided Q1 revenue to $60–63B and EPS to $37.15–39.15. The whisper EPS of $39.86 sits above the top of that range, and last quarter beat its own EPS guide by ≈$2.40. The stock trades below its ≈$789 200-day average.</td><td>DRAM price growth is slowing, inventory is up to 129 days, and the gross-margin guide was cut to ≈86.25% from 87%.</td></tr>\n<tr><td><span class=\"tk\">CCL</span> (repeat)</td><td>$29.11 (Dec 11, Earnings Whispers)</td><td>Fri Dec 18, BMO (company-confirmed)</td><td>Consensus of $0.23 and a whisper of $0.27 both sit above the company's ≈$0.20 Q4 guide. Last quarter it beat ($1.43 vs $1.36) and raised FY guidance. The stock is ≈8% below its post-report high. Carnival does not hedge fuel, so Friday's 5.9% oil drop is a direct tailwind.</td><td>The 2027 outlook is the swing factor: Europe pricing, a loyalty accounting change (≈0.4pt yield hit) and rising Caribbean capacity. It carries a heavy debt load.</td></tr></table></div>\n<p class=\"note\">Watch list only, not tracked picks. Setups are meant to be exited before the report.</p>\n<p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "Earnings Whispers: companies reporting after the close, Fri Dec 11, 2026",
+     "url": "https://www.earningswhispers.com/calendar/20261211/3"
+    },
+    {
+     "title": "Digrin earnings calendar, Dec 14, 2026",
+     "url": "https://www.digrin.com/stocks/earnings_calendar/2026-12-14"
+    },
+    {
+     "title": "Digrin earnings calendar, Dec 11, 2026",
+     "url": "https://www.digrin.com/stocks/earnings_calendar/2026-12-11"
+    },
+    {
+     "title": "Stockti earnings calendar, Dec 14-18, 2026",
+     "url": "https://stockti.com/earnings-calendar/dec-14-18-2026"
+    },
+    {
+     "title": "Rock & Turner: Fri, Dec 11, 2026 The Market Today",
+     "url": "https://rockandturner.substack.com/p/fri-dec-11-2026-the-market-today"
+    },
+    {
+     "title": "Finviz/Earnings Whispers: Micron's whisper sits above its own guidance",
+     "url": "https://finviz.com/news/432800/microns-whisper-sits-above-its-own-guidance-as-a-battered-stock-tests-the-memory-boom"
+    },
+    {
+     "title": "Motley Fool: Micron reports Dec. 17",
+     "url": "https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch"
+    },
+    {
+     "title": "Finviz/Earnings Whispers: Carnival faces a bar set above its own guidance",
+     "url": "https://finviz.com/news/432797/carnival-faces-a-bar-set-above-its-own-guidance-as-europe-recovery-gets-tested"
+    },
+    {
+     "title": "IG: Carnival Q4 earnings preview",
+     "url": "https://www.ig.com/uk/news-and-trade-ideas/carnival-q4-earnings-preview-can-the-2027-outlook-keep-the-rally-alive-261204"
+    }
+   ]
+  },
+  {
    "date": "2026-12-11",
    "screen": "under20",
    "headline": "No under-$20 qualifiers on a thin slate; Planet Labs grew 32% but guided Q4 below estimates",
