@@ -151,6 +151,16 @@
    "premarket_ref": null,
    "report": "/#/all/2026-12-10",
    "note": "[All] Revenue +35%, EPS beat, backlog +50%, no debt"
+  },
+  {
+   "id": "2026-12-16-JBL",
+   "date": "2026-12-16",
+   "symbol": "JBL",
+   "name": "Jabil Inc.",
+   "direction": "long",
+   "premarket_ref": 282.0,
+   "report": "/#/all/2026-12-16",
+   "note": "[All] Revenue +51%, EPS $4.96 vs $4.05 est, FY27 guide raised to $50.4B revenue and $22.25 EPS"
   }
  ]
 }

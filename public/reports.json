@@ -1,6 +1,168 @@
 {
  "reports": [
   {
+   "date": "2026-12-16",
+   "screen": "under20",
+   "headline": "No Under $20 qualifiers: Genasys grew 26% and turned a profit, but it is a $1.36 micro cap with weak liquidity",
+   "summary": "No company priced under $20 and above the market-cap floor posted a qualifying report since Tuesday's close. Genasys had the best numbers of the small names, but it is a penny stock with a current ratio of 0.76. There are no under-$20 setups for Dec 21–23.",
+   "html": "<h2>Finalists</h2><p>None today. Since Tuesday's close, the under-$20 names on the calendars were penny stocks or micro caps below the ≈$300M market-cap floor.</p>\n<h2>Reported but failed</h2><div class=\"tablewrap\"><table><tr><th>Ticker</th><th>Why it failed</th></tr>\n<tr><td><span class=\"tk\">GNSS</span></td><td>Genasys, Tue AMC. Q4 revenue +26% to $21.4M (est. $17.3M) and net income of $6.3M vs a $1.4M loss a year ago. But the stock closed at $1.36, for a market cap of roughly $60M. Cash and securities are only $5.6M, the current ratio is 0.76, and the company relies on lender waivers. <span class=\"up\">+8%</span> after hours at $1.47.</td></tr>\n<tr><td><span class=\"tk\">OPXS</span></td><td>Optex Systems, listed for Tue AMC. About $50M market cap, below the floor. Its release was not reviewed.</td></tr>\n<tr><td><span class=\"tk\">TOUR</span></td><td>Tuniu, Wed BMO. About $42M market cap, below the floor. Its release was not reviewed.</td></tr>\n<tr><td><span class=\"tk\">OGI</span></td><td>Organigram, listed for Wed BMO. About $80M market cap, below the floor. Its release was not reviewed.</td></tr>\n</table></div>\n<p class=\"note\">Driven Brands (DRVN) appeared on one calendar as expected Tuesday, but no Q3 report was found; its 10-Q filing has been delayed. Uxin (UXIN) appeared on two calendars for this morning, but no release was found.</p>\n<h2>Macro</h2><p>The S&amp;P 500 fell 1.3% Tuesday to about 6,893 and the Dow lost 786 points. Futures were rebounding: at 7:45 a.m. ET, SPY was up 0.7% and QQQ 1.4%, led by chips. November retail sales were flat, matching the forecast, but rose 0.7% excluding autos and gasoline. The 10-year yield was about 4.84%. CME FedWatch showed about an 83% chance of a Fed rate hike in January. US crude was about $76–77. Lennar and MillerKnoll report after today's close; Micron, Accenture and Cintas report tomorrow.</p>\n<h2>Reporting in 3–5 days: setups to watch</h2><p>None priced under $20 for Dec 21–23. Ennis (EBF, $18.38) is listed for Monday Dec 21, but its revenue grew only 3.3% last quarter and its reported EPS fell.</p>\n<p class=\"note\">Watch list only, not tracked picks. Setups are meant to be exited before the report.</p><p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "Genasys Q4 FY26 release (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000924383/000119312526497524/gnss-ex99_1.htm"
+    },
+    {
+     "title": "Genasys call and price reaction (Investing.com)",
+     "url": "https://in.investing.com/news/stock-market-news/earnings-call-transcript-genasys-tops-q4-2026-estimates-as-shares-rise-after-hours-93CH-5759351"
+    },
+    {
+     "title": "After-close calendar, Dec 15 (Earnings Whispers)",
+     "url": "https://www.earningswhispers.com/calendar/20261215/3"
+    },
+    {
+     "title": "Calendar and market caps, Dec 16 (The Right Trader)",
+     "url": "https://therighttrader.com/earnings-calendar/today"
+    },
+    {
+     "title": "Driven Brands Q3 status (MarketBeat)",
+     "url": "https://www.marketbeat.com/earnings/reports/2026-12-1-driven-brands-holdings-inc-stock/"
+    },
+    {
+     "title": "Earnings calendar, Dec 21 (TipRanks)",
+     "url": "https://www.tipranks.com/calendars/earnings/2026-12-21"
+    },
+    {
+     "title": "Ennis last-quarter release (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000033002/000119312526396197/ebf-ex99_1.htm"
+    },
+    {
+     "title": "Pre-market brief, Dec 16 (Unusual Whales)",
+     "url": "https://unusualwhales.com/news/premarket-brief-stocks-jabil-heico-nordson-2026-12-16"
+    },
+    {
+     "title": "Before the bell, Dec 16 (The Company Chronicle)",
+     "url": "https://thecompanychronicle.com/story/before-the-bell-december-16-2026"
+    },
+    {
+     "title": "Retail sales flat in November (MLQ)",
+     "url": "https://mlq.ai/news/us-retail-sales-flat-in-november-as-gas-station-sales-drop-53/"
+    },
+    {
+     "title": "Futures, yields and Fed odds (Benzinga)",
+     "url": "https://benzinga.com/markets/equities/26/12/64194215/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-backs-jensen-huang-amid-china-chip-probe-hei-ndsn-prax-in-focus"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "screen": "all",
+   "headline": "Jabil qualifies: revenue +51%, EPS beat by 22%, and FY27 outlook raised to $50.4B",
+   "summary": "Jabil is the one finalist. It beat on revenue and EPS and raised its full-year revenue, margin, EPS and cash-flow targets. HEICO and Worthington Enterprises had strong quarters but are near misses, and there are no setups for Dec 21–23.",
+   "html": "<h2>Finalists</h2>\n<div class=\"card\"><p><span class=\"tk\">JBL</span> Jabil · $282.00 pre-market at about 8:50 a.m. ET <span class=\"up\">+18.7%</span> vs $237.56 close. Quotes this morning ranged from about $268 to $284.</p>\n<p><b>Why it ranks here:</b> #1 of 1. It had the largest beat, the fastest growth and the only full-year guidance raise of the larger companies checked.</p>\n<p><b>Numbers (Q1 FY27):</b> revenue $12.55B, +51% y/y (est. $10.89B). Core EPS $4.96 vs $4.05 est. and $2.85 a year ago; GAAP EPS $3.88 vs $1.35. Core operating margin 5.9% vs 5.5%. Adj. free cash flow $428M vs $272M.</p>\n<p><b>FY27 guidance, raised:</b></p>\n<div class=\"tablewrap\"><table><tr><th>Item</th><th>New</th><th>Prior</th><th>Estimate</th></tr>\n<tr><td>Revenue</td><td>$50.4B</td><td>$44.5B</td><td>$44.8B</td></tr>\n<tr><td>Core EPS</td><td>$22.25</td><td>$17.55</td><td>$17.69</td></tr>\n<tr><td>Core operating margin</td><td>6.5%</td><td>6.1%</td><td>n/a</td></tr>\n<tr><td>Adj. free cash flow</td><td>$1.8B+</td><td>≈$1.6B</td><td>n/a</td></tr></table></div>\n<p>AI-related revenue is now expected to reach about $27.6B, +92%. Q2 guidance is revenue of $11.5–12.5B and core EPS of $4.79–5.39. No Q2 consensus was found.</p>\n<p><b>Why it qualifies:</b> the growth looks mostly organic. Jabil paid no cash for acquisitions in the quarter, though it does not publish an organic figure. Total debt was flat at $3.4B against $1.4B of cash.</p>\n<p><b>Setup:</b> the stock closed Tuesday about 45% below its 52-week high of $428.93. At $282 it trades at about 12.7 times the new FY27 core EPS target.</p>\n<p><b>Red flags:</b></p><ul>\n<li><b>Back-half ramp:</b> the Q2 revenue midpoint of $12.0B is below Q1. After that, the full-year targets need about $12.9B of revenue and $6.10 of core EPS per quarter in the second half.</li>\n<li><b>Working capital:</b> inventory rose 35% in three months to $10.0B, and payables rose to $20.0B from $14.4B. Current liabilities exceed current assets by $459M.</li>\n<li><b>Thin margins:</b> gross margin slipped to 8.6% from 8.9%.</li>\n<li><b>AI concentration:</b> about 55% of FY27 revenue is tied to AI spending.</li>\n<li><b>Earnings quality:</b> core EPS excludes $70M of stock compensation and $27M of restructuring. The quarter's $699M of buybacks exceeded its free cash flow.</li>\n<li><b>Gap risk:</b> much of the good news may already be in a jump of almost 19%.</li></ul>\n<p><b>Next earnings:</b> not announced. Last year's Q2 report came in March, so it is likely outside the 6-week window.</p></div>\n<h2>Near misses</h2>\n<div class=\"card\"><p><span class=\"tk\">HEI</span> HEICO · $339.04 pre-market at 8:00 a.m. ET <span class=\"down\">−5.2%</span></p>\n<p><b>Numbers (Q4 FY26):</b> sales +21% to $1.459B (est. $1.43B). EPS $1.77 vs $1.65 est. and $1.33 a year ago. Operating margin 25.8% vs 23.1%. Net debt is 1.4 times EBITDA.</p>\n<p><b>Why it is not a finalist:</b> it gave no numeric FY27 guidance. Organic growth in Flight Support slowed to 9%, from 13% for the full year, and part of total growth came from acquisitions. Q4 operating cash flow fell to $271M from $295M, partly because of a one-time $76.5M compensation payout. The P/E is about 59.</p></div>\n<div class=\"card\"><p><span class=\"tk\">WOR</span> Worthington Enterprises · ≈$61.10 pre-market <span class=\"up\">+12.5%</span></p>\n<p><b>Numbers (Q2 FY27):</b> sales +16.4% to $381.1M (est. $356.0M). Adj. EPS $0.90 vs $0.71 est. and $0.65 a year ago. Adj. EBITDA +33%, with a 21.1% margin vs 18.5%.</p>\n<p><b>Why it is not a finalist:</b> organic growth was 10.2%, so it clears 15% only with acquisitions. It gave no numeric guidance. Free cash flow fell to $27.5M from $39.1M, and $38.8M of profit came from joint ventures it does not control.</p></div>\n<h2>Reported but failed</h2><div class=\"tablewrap\"><table><tr><th>Ticker</th><th>Why it failed</th></tr>\n<tr><td><span class=\"tk\">NDSN</span></td><td>Nordson: Q4 sales +13% to $848M, below the 15% bar. Adj. EPS $3.52, +16%. Backlog +36%, but gross margin fell to 54.7% from 56.3%. FY27 sales guide $3.245–3.365B. <span class=\"up\">+2.5%</span> pre-market.</td></tr>\n<tr><td><span class=\"tk\">TTC</span></td><td>Toro: Q4 sales +9% to $1.16B, 6% organic. FY27 EPS guide of $4.90–5.20 has a midpoint of $5.05, below the $5.10 estimate.</td></tr>\n<tr><td><span class=\"tk\">ABM</span></td><td>ABM Industries: Q4 revenue +5.8% to $2.4B, 4.1% organic. Adj. EPS $1.34 beat $1.24, but FY27 growth is guided to only 4–5%.</td></tr>\n</table></div>\n<h2>Macro</h2><p>The S&amp;P 500 fell 1.3% Tuesday to about 6,893 and the Dow lost 786 points. Futures were rebounding: at 7:45 a.m. ET, SPY was up 0.7% and QQQ 1.4%, led by chips. November retail sales were flat, matching the forecast, but rose 0.7% excluding autos and gasoline. The 10-year yield was about 4.84%. CME FedWatch showed about an 83% chance of a Fed rate hike in January. US crude was about $76–77. Lennar and MillerKnoll report after today's close; Micron, Accenture and Cintas report tomorrow.</p>\n<h2>Reporting in 3–5 days: setups to watch</h2><p>None today. The Dec 21–23 calendar is thin, and neither large confirmed report stands out:</p>\n<ul><li><b>Paychex</b> (PAYX, $106.92 on TipRanks; Tue Dec 22, BMO): RBC expects a slight Q2 beat, and the stock has pulled back from about $116 in early December. But management guided Q2 revenue growth to only about 4%, kept most of its full-year outlook unchanged, and several firms cut targets in September. RBC also says guidance for its largest segment could be trimmed.</li>\n<li><b>KB Home</b> (KBH, $41.70; Tue Dec 22, AMC): near its 52-week low, but revenue fell 20% last quarter and analyst targets have been cut. Lennar's report tonight is the read-through.</li></ul>\n<p><b>Date checks:</b> Enerpac and Worthington Steel appear on some calendars for Dec 22–23, but both companies have set January dates. FedEx Freight is listed for Dec 22 on TipRanks, but no company confirmation was found. Carnival, on this list through Tuesday, reports Friday Dec 18 before the open and is now inside the 3-day window.</p>\n<p class=\"note\">Watch list only, not tracked picks. Setups are meant to be exited before the report.</p><p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "Jabil Q1 FY27 release (Business Wire)",
+     "url": "https://www.businesswire.com/news/home/20261216570170/en/Jabil-Posts-First-Quarter-Results"
+    },
+    {
+     "title": "Jabil vs consensus (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-stock-surges-strong-q1-130856239.html"
+    },
+    {
+     "title": "Jabil prior vs new guidance (AI Stock Wire)",
+     "url": "https://aistockwire.com/blog/jabil-jbl-q1-fy2027-earnings-outlook-raised-ai-revenue-december-2026"
+    },
+    {
+     "title": "Jabil pre-market price (MLQ)",
+     "url": "https://mlq.ai/news/jabil-jumps-19-premarket-as-it-lifts-2027-revenue-outlook-to-504b/"
+    },
+    {
+     "title": "Jabil 52-week range (GuruFocus)",
+     "url": "https://www.gurufocus.com/news/9251606/jabil-inc-jbl-stock-down-38-now-undervalued-gf-score-95100"
+    },
+    {
+     "title": "Jabil working capital and AI share (Panabee)",
+     "url": "https://www.panabee.com/news/jabil-earnings-q1-2027"
+    },
+    {
+     "title": "HEICO Q4 FY26 release (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000046619/000004661926000023/a10312026ex991earningsrele.htm"
+    },
+    {
+     "title": "HEICO price and estimates (GuruFocus)",
+     "url": "https://www.gurufocus.com/news/9259316/why-is-heico-hei-stock-down-in-premarket-trading-today-q4-results-reaction"
+    },
+    {
+     "title": "Worthington Enterprises Q2 FY27 release (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/15/3422150/0/en/worthington-enterprises-reports-second-quarter-fiscal-2027-results.html"
+    },
+    {
+     "title": "Worthington Enterprises pre-market move (Benzinga)",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64194276/why-worthington-enterprises-shares-are-trading-higher-by-over-12-here-are-20-stocks-moving-premarket"
+    },
+    {
+     "title": "Nordson Q4 FY26 release (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000072331/000007233126000085/ndsn-20261213xex991.htm"
+    },
+    {
+     "title": "Toro Q4 FY26 release (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000737758/000073775826000064/ttc12162026exhibit991.htm"
+    },
+    {
+     "title": "Toro guidance vs consensus (TipRanks)",
+     "url": "https://www.tipranks.com/news/the-fly/toro-company-sees-fy27-adjusted-eps-4-90-5-20-consensus-5-10-thefly-news"
+    },
+    {
+     "title": "ABM Q4 FY26 release (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/16/3422446/799/en/abm-reports-fourth-quarter-and-full-fiscal-2026-results-and-provides-fiscal-2027-outlook.html"
+    },
+    {
+     "title": "Paychex Q2 preview (Finimize)",
+     "url": "https://finimize.com/content/paychexs-q2-could-beat-estimates-says-rbc"
+    },
+    {
+     "title": "Paychex Q2 guidance (Pomegra)",
+     "url": "https://pomegra.io/news/paychex-slides-9-as-weak-q2-outlook-overshadows-beat"
+    },
+    {
+     "title": "Paychex report timing (MarketBeat)",
+     "url": "https://www.marketbeat.com/instant-alerts/upcoming-paychex-payx-projected-to-announce-earnings-on-tuesday-2026-12-15/"
+    },
+    {
+     "title": "KB Home preview (MarketBeat)",
+     "url": "https://www.marketbeat.com/instant-alerts/upcoming-kb-home-kbh-expected-to-post-earnings-on-tuesday-2026-12-15/"
+    },
+    {
+     "title": "Earnings calendar, Dec 22 (TipRanks)",
+     "url": "https://www.tipranks.com/calendars/earnings/2026-12-22"
+    },
+    {
+     "title": "Enerpac report date (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/14/3421211/0/en/enerpac-tool-group-schedules-first-quarter-fiscal-2027-earnings-release-and-conference-call.html"
+    },
+    {
+     "title": "Worthington Steel report date (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/worthington-steel-webcast-discussion-second-210500623.html"
+    },
+    {
+     "title": "Pre-market brief, Dec 16 (Unusual Whales)",
+     "url": "https://unusualwhales.com/news/premarket-brief-stocks-jabil-heico-nordson-2026-12-16"
+    },
+    {
+     "title": "Before the bell, Dec 16 (The Company Chronicle)",
+     "url": "https://thecompanychronicle.com/story/before-the-bell-december-16-2026"
+    },
+    {
+     "title": "Retail sales flat in November (MLQ)",
+     "url": "https://mlq.ai/news/us-retail-sales-flat-in-november-as-gas-station-sales-drop-53/"
+    },
+    {
+     "title": "Futures, yields and Fed odds (Benzinga)",
+     "url": "https://benzinga.com/markets/equities/26/12/64194215/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-backs-jensen-huang-amid-china-chip-probe-hei-ndsn-prax-in-focus"
+    }
+   ]
+  },
+  {
    "date": "2026-12-15",
    "screen": "under20",
    "headline": "No Under $20 qualifiers: Dave & Buster's, Electrovaya and EHang all fall short, and no under-$20 setups this week",
