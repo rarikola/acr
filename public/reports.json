@@ -1,6 +1,192 @@
 {
  "reports": [
   {
+   "date": "2026-12-17",
+   "screen": "under20",
+   "headline": "No Under $20 qualifiers: Yuanbao grew 24% and is very profitable, but it trades only about 36,000 shares a day",
+   "summary": "No company priced under $20 passed. Yuanbao cleared the growth bar, but the stock is too thinly traded and its older businesses grew only about 5%. FuelCell Energy and MillerKnoll both posted lower sales and weak outlooks, and there are no under-$20 setups for Dec 22–24.",
+   "html": "<h2>Finalists</h2><p>None today.</p>\n<h2>Near miss</h2>\n<div class=\"card\"><p><span class=\"tk\">YB</span> Yuanbao (China, online insurance) · $12.73 pre-market <span class=\"down\">−0.3%</span></p>\n<p><b>Numbers (Q3 2026):</b> revenue +24.0% to RMB1.44B ($214.2M). Net income +21.4% to $67.1M, a 31.3% margin. Diluted EPS $1.39 per ADS. Operating cash flow +76% to $85.6M. Cash, deposits and short-term investments of $793.5M exceed its market cap of about $567M.</p>\n<p><b>Why it is not a finalist:</b></p><ul>\n<li><b>Liquidity:</b> average volume is only about 36,000–40,000 shares a day, so it fails the actively traded test.</li>\n<li><b>Growth quality:</b> RMB219M of revenue came from an advertising business that started in Q2. Without it, revenue grew about 5%.</li>\n<li><b>No yardstick:</b> no consensus estimate was found, so a beat cannot be confirmed, and management gave no 2027 guidance.</li></ul></div>\n<h2>Reported but failed</h2><div class=\"tablewrap\"><table><tr><th>Ticker</th><th>Why it failed</th></tr>\n<tr><td><span class=\"tk\">FCEL</span></td><td>FuelCell Energy, Thu BMO ($7.53 on TipRanks, Wed morning). Q4 revenue fell about 4% to $52.7M. Gross loss widened to $26.4M from $6.6M and net loss to $48.0M from $29.3M. Q1 revenue guide of $20–24M is lower again. The share count rose about 74% in a year.</td></tr>\n<tr><td><span class=\"tk\">MLKN</span></td><td>MillerKnoll, Wed AMC ($13.92 pre-market, <span class=\"down\">−15.9%</span>). Q2 sales −1.6% to $940.1M. Adj. EPS of $0.43 missed $0.46. FY27 adj. EPS guide cut to $1.65–1.85 from $1.85–2.15.</td></tr>\n<tr><td><span class=\"tk\">ARQQ</span></td><td>Arqit Quantum, Thu BMO. FY26 revenue was only $990,000, far too small for this screen.</td></tr>\n<tr><td><span class=\"tk\">OCC</span></td><td>Optical Cable, listed for Thu BMO. About $66M market cap, below the floor. Its release was not reviewed.</td></tr>\n</table></div>\n<p class=\"note\">Uxin (UXIN) is still listed as expected this morning, but no release was found. Innovative Aerosystems (IA) traded just above $20 and is covered in the $20+ report.</p>\n<h2>Macro</h2><p>Futures were higher for a second day, led by chips: at 7:45 a.m. ET, SPY was up 1.3% and QQQ 2.0%. The 8:30 a.m. data was mixed. Jobless claims fell to 181,000 (est. 195,000), but the Philadelphia Fed index slid to 2.3 (est. about 12) and building permits dropped 8.2% to 1.191M (est. 1.310M). Import prices rose 0.8% vs an expected decline. The 10-year yield was about 4.90%. The ECB raised its deposit rate to 2.75%, and the Bank of England held at 4% in a 5–4 vote. US crude was about $80. Micron and Nike report after today's close; Carnival, Darden and Winnebago are listed for tomorrow.</p>\n<h2>Reporting in 3–5 days: setups to watch</h2><p>None priced under $20 for Dec 22–24. The only under-$20 names found on the calendars, enGene (ENGN) and Millennial Potash (MLPNF), are penny stocks below the market-cap floor.</p>\n<p class=\"note\">Watch list only, not tracked picks. Setups are meant to be exited before the report.</p><p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "Yuanbao Q3 2026 release (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/17/3423301/0/en/yuanbao-inc-announces-third-quarter-2026-unaudited-financial-results.html"
+    },
+    {
+     "title": "Yuanbao call and pre-market price (Investing.com)",
+     "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-yuanbao-posts-strong-q3-2026-growth-shares-slip-premarket-93CH-5092526"
+    },
+    {
+     "title": "Yuanbao market cap and volume (TipRanks)",
+     "url": "https://www.tipranks.com/stocks/yb/stock-analysis"
+    },
+    {
+     "title": "FuelCell Energy Q4 FY26 release (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/17/3423420/8041/en/fuelcell-energy-reports-full-year-and-fourth-fiscal-quarter-2026-results-advances-data-center-deliveries-and-manufacturing-scale.html"
+    },
+    {
+     "title": "MillerKnoll Q2 FY27 release (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000066382/000006638226000180/mlkn8k_11282026ex991.htm"
+    },
+    {
+     "title": "MillerKnoll EPS estimate (Everhint)",
+     "url": "https://www.everhint.com/earnings-reports-december-16-2026-evening-update-last-24-hours-pacific-time/"
+    },
+    {
+     "title": "MillerKnoll pre-market price (Benzinga)",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64236943/why-autonomix-medical-shares-are-trading-higher-by-around-40-here-are-20-stocks-moving-premarket"
+    },
+    {
+     "title": "Arqit FY26 results (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001859690/000110465926138108/tm2632083d1_ex99-1.htm"
+    },
+    {
+     "title": "Prices and market caps, Dec 17 calendar (TipRanks)",
+     "url": "https://www.tipranks.com/calendars/earnings/2026-12-17"
+    },
+    {
+     "title": "Pre-market brief, Dec 17 (Unusual Whales)",
+     "url": "https://unusualwhales.com/news/premarket-brief-stocks-accenture-lennar-2026-12-17"
+    },
+    {
+     "title": "Before the bell, Dec 17 (The Company Chronicle)",
+     "url": "https://thecompanychronicle.com/story/before-the-bell-december-17-2026"
+    },
+    {
+     "title": "Jobless claims, permits and Philly Fed (GlobalEye24)",
+     "url": "https://globaleye24.com/news/us-jobless-claims-fall-to-181k-as-housing-and-philly-fed-disappoint-5831"
+    },
+    {
+     "title": "Before-open calendar, Dec 17 (Earnings Whispers)",
+     "url": "https://www.earningswhispers.com/calendar/20261217/1"
+    },
+    {
+     "title": "After-close calendar, Dec 16 (Earnings Whispers)",
+     "url": "https://www.earningswhispers.com/calendar/20261216/3"
+    },
+    {
+     "title": "Earnings calendar, Dec 22 (TipRanks)",
+     "url": "https://www.tipranks.com/calendars/earnings/2026-12-22"
+    },
+    {
+     "title": "Earnings calendar, Dec 23 (TipRanks)",
+     "url": "https://www.tipranks.com/calendars/earnings/2026-12-23"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "screen": "all",
+   "headline": "CarMax narrowly qualifies: revenue +15.3%, adjusted EPS $0.76 vs about $0.42 expected",
+   "summary": "CarMax is the one finalist, and it only just clears the 15% growth bar. It beat on revenue and EPS and improved its full-year unit-margin outlook, but finance income fell and loan-loss provisions rose. Innovative Aerosystems grew 55% but its margins and profit dropped, and there are no setups for Dec 22–24.",
+   "html": "<h2>Finalists</h2>\n<div class=\"card\"><p><span class=\"tk\">KMX</span> CarMax · <span class=\"up\">+6.3%</span> pre-market at about 6:00 a.m. ET. No pre-market dollar quote was verified; sources this morning showed a last price of about $49.40–49.50.</p>\n<p><b>Why it ranks here:</b> #1 of 1. It is the only larger company this morning that cleared 15% growth, beat on both lines and improved part of its outlook. It is a narrow pass, not a standout.</p>\n<p><b>Numbers (Q3 FY27):</b></p>\n<div class=\"tablewrap\"><table><tr><th>Item</th><th>Result</th><th>Year ago / growth</th><th>Estimate</th></tr>\n<tr><td>Revenue</td><td>$6.68B</td><td>+15.3%</td><td>$6.49–6.62B</td></tr>\n<tr><td>Adjusted EPS</td><td>$0.76</td><td>$0.52</td><td>$0.40–0.44</td></tr>\n<tr><td>GAAP EPS</td><td>$0.58</td><td>$0.43</td><td>see note below</td></tr>\n<tr><td>Same-store used units</td><td>+13.5%</td><td>n/a</td><td>n/a</td></tr>\n<tr><td>Gross profit</td><td>$683.2M</td><td>+15.8%</td><td>n/a</td></tr>\n<tr><td>SG&amp;A</td><td>$587.2M</td><td>+1.0%</td><td>n/a</td></tr></table></div>\n<p><b>Outlook, partly improved:</b> the full-year drop in retail profit per car is now expected to be under $150, versus under $200 before. Protection-plan profit per car is expected to rise about $60, versus $35 before. CarMax gave no full-year revenue or EPS target.</p>\n<p><b>Why it qualifies:</b> same-store unit growth shows that demand was largely organic. Costs rose far more slowly than sales, with SG&amp;A per unit down 10.9%. Nine-month operating cash flow was $1.34B against $275M of capital spending, and buybacks have resumed.</p>\n<p><b>Setup:</b> the shares were about 24% below their 52-week high of $65.28, at about 24 times trailing earnings.</p>\n<p><b>Red flags:</b></p><ul>\n<li><b>Size of the beat:</b> adjusted EPS excludes a $28.1M pension charge (about $0.20 a share). Some estimates appear to have included that charge, so the like-for-like beat may be closer to $0.58 vs $0.41. A similar charge is expected next quarter.</li>\n<li><b>Credit:</b> loan-loss provisions rose to $92.7M from $73.4M, and CarMax is lending more to lower-tier borrowers.</li>\n<li><b>Finance income:</b> down 17.7% to $143.8M, partly because a loan-sale gain fell in Q2 this year instead of Q3.</li>\n<li><b>Growth durability:</b> sales growth slowed from about 19% last quarter. One analysis tied about half of that quarter's same-store growth to FTC enforcement on advertised prices, a boost that fades around May.</li>\n<li><b>Margins per car:</b> retail profit per unit fell $74 to $2,161, and wholesale fell $92 to $807.</li>\n<li><b>Cash and debt:</b> nine-month operating cash flow fell 43%. Corporate long-term debt is about $1.7B, on top of $15.5B of non-recourse auto-loan notes.</li></ul>\n<p><b>Next earnings:</b> April 13, 2027, outside the 6-week window.</p></div>\n<h2>Near miss</h2>\n<div class=\"card\"><p><span class=\"tk\">IA</span> Innovative Aerosystems · $21.55 early pre-market <span class=\"up\">+7.3%</span>, before the results came out. No verified reaction price was found.</p>\n<p><b>Numbers (Q4 FY26):</b> sales +55.1% to $34.5M, of which 21.6% was organic and the rest acquired. Adj. EPS $0.31 vs $0.41 a year ago; GAAP EPS $0.22 vs $0.39. Backlog +30% to $100.9M.</p>\n<p><b>Why it is not a finalist:</b> gross margin fell to 47.4% from 63.2% and net income dropped 42%. Free cash flow was −$3.0M. Net debt is 2.2 times EBITDA after the latest acquisition. Part of the comparison is a $1.8M tax-credit benefit a year ago.</p></div>\n<h2>Reported but failed</h2><div class=\"tablewrap\"><table><tr><th>Ticker</th><th>Why it failed</th></tr>\n<tr><td><span class=\"tk\">CTAS</span></td><td>Cintas: Q2 revenue +9.5% to $3.07B, 9.3% organic. Adj. EPS $1.41, +16.5%. It raised FY27 revenue and EPS guidance, but growth is below the bar. <span class=\"up\">+3.2%</span> pre-market.</td></tr>\n<tr><td><span class=\"tk\">ACN</span></td><td>Accenture: Q1 revenue +4% to $19.4B. EPS $4.06 beat about $3.94, but free cash flow fell to $0.78B from $1.51B and the FY27 EPS range was lowered for currency. <span class=\"up\">+6.5%</span> pre-market.</td></tr>\n<tr><td><span class=\"tk\">FDS</span></td><td>FactSet: Q1 revenue +5.9% to $643.8M. Adj. EPS $5.25, +16%, beat about $5.01. FY27 guidance was only reaffirmed. <span class=\"up\">+6.0%</span> pre-market.</td></tr>\n<tr><td><span class=\"tk\">GIS</span></td><td>General Mills: Q2 sales −4% to $4.7B. Adj. EPS $1.06, with FY27 EPS now expected toward the low end of $3.00–3.20.</td></tr>\n<tr><td><span class=\"tk\">LEN</span></td><td>Lennar, Wed AMC: Q4 revenue −18% to $7.65B. Adj. EPS of $0.79 missed $1.43. Orders fell 20%, and Q1 gross margin is guided to about 11%. <span class=\"down\">−6.3%</span> pre-market.</td></tr>\n</table></div>\n<h2>Macro</h2><p>Futures were higher for a second day, led by chips: at 7:45 a.m. ET, SPY was up 1.3% and QQQ 2.0%. The 8:30 a.m. data was mixed. Jobless claims fell to 181,000 (est. 195,000), but the Philadelphia Fed index slid to 2.3 (est. about 12) and building permits dropped 8.2% to 1.191M (est. 1.310M). Import prices rose 0.8% vs an expected decline. The 10-year yield was about 4.90%. The ECB raised its deposit rate to 2.75%, and the Bank of England held at 4% in a 5–4 vote. US crude was about $80. Micron and Nike report after today's close; Carnival, Darden and Winnebago are listed for tomorrow.</p>\n<h2>Reporting in 3–5 days: setups to watch</h2><p>None today. The Dec 22–24 calendar is thin, and neither confirmed larger report stands out:</p>\n<ul><li><b>Paychex</b> (PAYX, $107.13 on TipRanks; Tue Dec 22, BMO): TD Cowen and Stifel raised their targets to $117, and TD Cowen expects a modest beat. But both rate it Hold, 16 analysts have cut estimates ahead of the report, and Q1 revenue grew only 6%.</li>\n<li><b>KB Home</b> (KBH; Tue Dec 22, AMC): the read-through is now worse. Lennar missed badly last night and said the housing market \"continued to materially deteriorate.\"</li></ul>\n<p><b>Date check:</b> FedEx Freight (FDXF) is listed for Dec 22 on TipRanks, but it was scheduled to report on Oct 29 after a fiscal-year change, and no company confirmation of a December date was found.</p>\n<p class=\"note\">Watch list only, not tracked picks. Setups are meant to be exited before the report.</p><p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "CarMax Q3 FY27 release (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001170010/000117001026000114/q3fy27earningsrelease.htm"
+    },
+    {
+     "title": "CarMax release and next report date (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/carmax-reports-third-quarter-fiscal-105000832.html"
+    },
+    {
+     "title": "CarMax pre-market move (Investing.com)",
+     "url": "https://uk.investing.com/news/stock-market-news/premarket-movers-carmax-jumps-lennar-millerknoll-fall-5041780"
+    },
+    {
+     "title": "CarMax vs estimates (GuruFocus)",
+     "url": "https://www.gurufocus.com/news/9261422/carmax-kmx-q3-eps-of-058-beats-041-estimate-revenue-of-66803m-tops-forecast"
+    },
+    {
+     "title": "CarMax cash flow and credit (Panabee)",
+     "url": "https://www.panabee.com/news/carmax-earnings-q3-2027"
+    },
+    {
+     "title": "CarMax preview: FTC effect and estimates (Finviz)",
+     "url": "https://finviz.com/news/432790/carmax-must-prove-its-comp-surge-can-outlast-an-expiring-regulatory-tailwind"
+    },
+    {
+     "title": "CarMax price, range and P/E (MarketBeat)",
+     "url": "https://marketbeat.com/instant-alerts/congress-rep-gilbert-ray-cisneros-jr-purchases-shares-of-carmax-inc-nyse-kmx-2026-12-17"
+    },
+    {
+     "title": "Innovative Aerosystems Q4 FY26 release (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000836690/000110465926138117/tm2632106d1_ex99-1.htm"
+    },
+    {
+     "title": "Innovative Aerosystems pre-market price (Benzinga)",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64236943/why-autonomix-medical-shares-are-trading-higher-by-around-40-here-are-20-stocks-moving-premarket"
+    },
+    {
+     "title": "Cintas Q2 FY27 release (StockTitan)",
+     "url": "https://www.stocktitan.net/news/CTAS/cintas-corporation-announces-fiscal-2027-second-quarter-t05tvd8zwuma.html"
+    },
+    {
+     "title": "Accenture Q1 FY27 release (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000056/q1fy27earnings8-kexhibit.htm"
+    },
+    {
+     "title": "FactSet Q1 FY27 release (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001013237/000162828026079909/fdsq12027earningsrelease.htm"
+    },
+    {
+     "title": "General Mills Q2 FY27 release (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000040704/000162828026079908/a20261217ex99.htm"
+    },
+    {
+     "title": "Lennar Q4 results (Finexus)",
+     "url": "https://api.finexus.net/api/news/earnings/138862/html"
+    },
+    {
+     "title": "Estimates and prices, Dec 17 calendar (TipRanks)",
+     "url": "https://www.tipranks.com/calendars/earnings/2026-12-17"
+    },
+    {
+     "title": "Paychex targets and estimates (Investing.com)",
+     "url": "https://www.investing.com/news/analyst-ratings/paychex-stock-price-target-raised-to-117-by-td-cowen-ahead-of-q2-results-93CH-5071330"
+    },
+    {
+     "title": "Paychex report timing (Kalkine)",
+     "url": "https://kalkine.ca/news/industrials/how-has-paychex-nasdaqpayx-matched-forecasts-ahead-of-its-december-22-release"
+    },
+    {
+     "title": "KB Home report timing (MarketBeat)",
+     "url": "https://www.marketbeat.com/instant-alerts/upcoming-kb-home-kbh-expected-to-post-earnings-on-tuesday-2026-12-15/"
+    },
+    {
+     "title": "FedEx Freight Oct 29 report (Finviz)",
+     "url": "https://finviz.com/news/398068/fedex-freight-to-report-earnings-on-october-29-2026"
+    },
+    {
+     "title": "Pre-market brief, Dec 17 (Unusual Whales)",
+     "url": "https://unusualwhales.com/news/premarket-brief-stocks-accenture-lennar-2026-12-17"
+    },
+    {
+     "title": "Before the bell, Dec 17 (The Company Chronicle)",
+     "url": "https://thecompanychronicle.com/story/before-the-bell-december-17-2026"
+    },
+    {
+     "title": "Jobless claims, permits and Philly Fed (GlobalEye24)",
+     "url": "https://globaleye24.com/news/us-jobless-claims-fall-to-181k-as-housing-and-philly-fed-disappoint-5831"
+    },
+    {
+     "title": "Before-open calendar, Dec 17 (Earnings Whispers)",
+     "url": "https://www.earningswhispers.com/calendar/20261217/1"
+    },
+    {
+     "title": "After-close calendar, Dec 16 (Earnings Whispers)",
+     "url": "https://www.earningswhispers.com/calendar/20261216/3"
+    },
+    {
+     "title": "Earnings calendar, Dec 22 (TipRanks)",
+     "url": "https://www.tipranks.com/calendars/earnings/2026-12-22"
+    },
+    {
+     "title": "Earnings calendar, Dec 23 (TipRanks)",
+     "url": "https://www.tipranks.com/calendars/earnings/2026-12-23"
+    }
+   ]
+  },
+  {
    "date": "2026-12-16",
    "screen": "under20",
    "headline": "No Under $20 qualifiers: Genasys grew 26% and turned a profit, but it is a $1.36 micro cap with weak liquidity",

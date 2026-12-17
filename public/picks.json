@@ -161,6 +161,16 @@
    "premarket_ref": 282.0,
    "report": "/#/all/2026-12-16",
    "note": "[All] Revenue +51%, EPS $4.96 vs $4.05 est, FY27 guide raised to $50.4B revenue and $22.25 EPS"
+  },
+  {
+   "id": "2026-12-17-KMX",
+   "date": "2026-12-17",
+   "symbol": "KMX",
+   "name": "CarMax, Inc.",
+   "direction": "long",
+   "premarket_ref": null,
+   "report": "/#/all/2026-12-17",
+   "note": "[All] Revenue +15.3%, adj. EPS $0.76 vs ~$0.42 est, unit-margin outlook improved; narrow pass on growth"
   }
  ]
 }
