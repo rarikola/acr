@@ -106,7 +106,7 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
       <svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#0f2a4a"/><path d="M16 6l3 7h7l-5.6 4.3L22.5 25 16 20.4 9.5 25l2.1-7.7L6 13h7z" fill="#e8b64c"/></svg>
       <div><b>Astra Capital Research</b><span>Daily pre-market earnings screen</span></div>
     </a>
-    <nav><div class="dd" data-g="latest"><button type="button" aria-haspopup="true" aria-expanded="false">Latest</button><div class="menu"><a href="/#/" data-k="latest-u20">Under $20</a><a href="/#/all" data-k="latest-all">$20+</a></div></div><div class="dd" data-g="picks"><button type="button" aria-haspopup="true" aria-expanded="false">Picks</button><div class="menu"><a href="/picks.html#under20" data-k="picks-u20">Under $20</a><a href="/picks.html#all" data-k="picks-all">$20+</a></div></div><a href="/#/about">About</a></nav>
+    <nav><div class="dd" data-g="latest"><button type="button" aria-haspopup="true" aria-expanded="false">Latest</button><div class="menu"><a href="/#/" data-k="latest-u20">Under $50</a><a href="/#/all" data-k="latest-all">$50+</a></div></div><div class="dd" data-g="picks"><button type="button" aria-haspopup="true" aria-expanded="false">Picks</button><div class="menu"><a href="/picks.html#under20" data-k="picks-u20">Under $50</a><a href="/picks.html#all" data-k="picks-all">$50+</a></div></div><a href="/#/about">About</a></nav>
   </div>
 </header>
 
@@ -115,7 +115,7 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
     <section class="panel">
       <div class="kicker">Track record</div>
       <h1>Pick Tracker</h1>
-      <nav class="tabs" id="tabs" aria-label="Screen"><a href="#under20" data-t="under20">Under $20</a><a href="#all" data-t="all">$20+</a></nav>
+      <nav class="tabs" id="tabs" aria-label="Screen"><a href="#under20" data-t="under20">Under $50</a><a href="#all" data-t="all">$50+</a></nav>
       <div class="meta" id="meta">Loading prices…</div>
 
       <div class="tiles" id="tiles"></div>
@@ -128,7 +128,7 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
 
       <h2>How picks are scored</h2>
       <ul class="rules">
-        <li><b>Under $20</b> shows picks from the Under $20 screen; <b>$20+</b> shows picks from the $20+ screen.</li>
+        <li><b>Under $50</b> shows picks from the Under $50 screen; <b>$50+</b> shows picks from the $50+ screen. Picks made before Dec 21, 2026 used a $20 split (Under $20 and $20+).</li>
         <li>Every finalist from the daily screen is added on its report date. Entries are never edited or removed, including losers.</li>
         <li><b>Entry</b> is the official opening price on the pick date. Reports are published before the open, so this is the first price anyone could trade at.</li>
         <li><b>Open picks</b> use the latest quote, delayed about 15 minutes.</li>
@@ -221,7 +221,7 @@ footer .wrap{padding-top:22px;padding-bottom:30px}
       tile('Avg return', s.avg_return==null?'—':pct(s.avg_return), 'per pick, entry to now/exit') +
       tile('Avg vs SPY', s.avg_vs_spy==null?'—':pct(s.avg_vs_spy), 'same window as each pick') +
       tile('Best / worst', s.best?esc(s.best)+' / '+esc(s.worst):'—', '');
-    table($open, open, false, tab==='under20' ? 'No open Under $20 picks right now.' : 'No open $20+ picks right now.');
+    table($open, open, false, tab==='under20' ? 'No open Under $50 picks right now.' : 'No open $50+ picks right now.');
     table($closed, closed, true, 'No closed picks yet. The first ones close '+(open.length?d(open.map(function(r){return r.exit_target;}).sort()[0]):'after 30 days')+'.');
     if(msg){ $meta.textContent = msg; return; }
     var t = new Date(data.updated);
