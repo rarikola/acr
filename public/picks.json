@@ -171,6 +171,16 @@
    "premarket_ref": null,
    "report": "/#/all/2026-12-17",
    "note": "[All] Revenue +15.3%, adj. EPS $0.76 vs ~$0.42 est, unit-margin outlook improved; narrow pass on growth"
+  },
+  {
+   "id": "2026-12-18-MU",
+   "date": "2026-12-18",
+   "symbol": "MU",
+   "name": "Micron Technology",
+   "direction": "long",
+   "premarket_ref": 812.4,
+   "report": "/#/all/2026-12-18",
+   "note": "[All] FQ1 revenue about +366% to $63.6B, EPS $39.93 vs $38.44, Q2 guide $68B above consensus, 87% gross margin"
   }
  ]
 }

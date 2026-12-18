@@ -1,6 +1,116 @@
 {
  "reports": [
   {
+   "date": "2026-12-18",
+   "screen": "under20",
+   "headline": "No Under $20 qualifiers: BlackBerry beat estimates, but growth slowed to 15% from 26%",
+   "summary": "BlackBerry beat on revenue and EPS and raised its FY27 EPS outlook, but growth slowed to 15% and the stock fell 7.6% after hours on a softer Q4 guide. The other under-$20 reporters were a crypto treasury company and small caps. No setups under $20 report in the next 3–5 trading days.",
+   "html": "<h2>Finalists</h2><p>None today. No company priced under about $20 that reported Thursday after the close or this morning cleared the 20% growth bar with verified numbers.</p><h2>Near miss</h2><div class=\"card\"><p><span class=\"tk\">BB</span> BlackBerry · $10.82 after hours (<span class=\"down\">−7.6%</span> from the $11.71 close)</p><p><b>Numbers (Q3 FY27, Thu AMC):</b> revenue +15% to $163.7M, vs about $148M expected. Adj. EPS $0.09 vs $0.05 expected. QNX revenue +35% to $92.7M. Secure Communications fell 9% to $60.7M. Adj. EBITDA +81% to $52.6M, a 32% margin. Operating cash flow $53.1M vs $17.9M. Cash and investments of $461.8M against $197.4M of notes. FY27 adj. EPS guide of $0.25–0.26 is above the roughly $0.22 consensus.</p><p><b>Why it is not a finalist:</b> growth of 15% is below the 20% bar and is slowing, not speeding up: last quarter it was +26%. The Q4 revenue guide of $155–163M is below this quarter. Secure Communications is shrinking. The stock fell after hours on the softer Q4 guide.</p></div><h2>Reported but failed</h2><div class=\"tablewrap\"><table><tr><th>Ticker</th><th>Why it failed</th></tr><tr><td><span class=\"tk\">FWDI</span></td><td>Forward Industries, Thu AMC. A Solana treasury company: reported EPS of $4.52 reflects crypto holdings, not operations, and revenue missed. Fails the quality test.</td></tr><tr><td><span class=\"tk\">HERE</span></td><td>Here Group, listed for Fri BMO. No release was found at run time.</td></tr><tr><td><span class=\"tk\">CSPI</span></td><td>CSPi, listed for Fri BMO. A small cap, likely below the market-cap floor (not verified). Its release was not reviewed.</td></tr></table></div><p class=\"note\">Nike ($33.03), Carnival ($29.20), Darden and Winnebago trade above $20 and are covered in the $20+ report.</p><h2>Macro</h2><p>Thursday was a broad rally: headlines put the S&amp;P 500 up about 3.2% and the Nasdaq up about 4%, with every S&amp;P sector higher, even as the ECB raised rates. This morning futures are giving some of it back. At 7:45 a.m. ET, SPY was down 0.5%, QQQ down 0.5% and IWM up 0.1%. Memory and AI names are weaker after Micron, with Sandisk down about 5.9% pre-market. University of Michigan consumer sentiment comes out at 10:00 a.m. ET (forecast 55.7 vs 51.5 prior).</p><h2>Reporting in 3–5 days: setups to watch</h2><p>None priced under $20. For Dec 23–28, the under-$20 names on the calendars are micro caps below the market-cap floor (enGene at $1.94, Millennial Potash at $1.37) or names whose dates are only \"projected\", with no company confirmation found. Ennis (EBF, $18.34, about $464M market cap) is listed for Mon Dec 21, which is outside the window, and that date is unconfirmed.</p><p class=\"note\">Watch list only, not tracked picks. Setups are meant to be exited before the report.</p><p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "BlackBerry Q3 FY27 release (SEC 8-K Ex. 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001070235/000107023526000164/q3fy27ex-991.htm"
+    },
+    {
+     "title": "BlackBerry Q2 FY27 release (SEC 8-K Ex. 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001070235/000107023526000112/q2fy27ex-991.htm"
+    },
+    {
+     "title": "Investing.com: BlackBerry Q3 2027 call transcript",
+     "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-blackberry-tops-q3-2027-estimates-shares-slip-after-hours-93CH-5093902"
+    },
+    {
+     "title": "Unusual Whales: pre-market brief Dec 18 (Micron, Nike, Darden)",
+     "url": "https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18"
+    },
+    {
+     "title": "Earnings Whispers: before the open Dec 18",
+     "url": "https://www.earningswhispers.com/calendar/20261218/1"
+    },
+    {
+     "title": "EarningsToday: Dec 17 calendar",
+     "url": "https://www.earningstoday.com/earnings-calendar/daily/2026-12-17"
+    },
+    {
+     "title": "Everhint: Dec 17 evening earnings update",
+     "url": "https://www.everhint.com/earnings-reports-december-17-2026-evening-update-last-24-hours-pacific-time/"
+    },
+    {
+     "title": "TipRanks earnings calendar Dec 23",
+     "url": "https://www.tipranks.com/calendars/earnings/2026-12-23"
+    },
+    {
+     "title": "TipRanks earnings calendar Dec 21",
+     "url": "https://www.tipranks.com/calendars/earnings/2026-12-21"
+    },
+    {
+     "title": "NextEarningsDate: December 2026",
+     "url": "https://www.nextearningsdate.com/202612.html"
+    },
+    {
+     "title": "TheStreet: earnings week of Dec 21",
+     "url": "https://pro.thestreet.com/earnings/week/2026-12-21"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "screen": "all",
+   "headline": "Micron qualifies: revenue up about 366% to $63.6B and a beat on both lines, but the stock is down 5.5% pre-market after a 20% run",
+   "summary": "Micron is the only qualifier: record revenue of $63.61B, EPS of $39.93 vs $38.44, and a Q2 guide modestly above consensus. Nike, Darden, Carnival and Winnebago fail on growth. No confirmed setups fall in the 3–5 day window over the holiday week.",
+   "html": "<h2>Finalists</h2><div class=\"card\"><p><span class=\"tk\">MU</span> Micron Technology · $812.40 pre-market (<span class=\"down\">−5.5%</span>)</p><p><b>Why it ranks here:</b> #1 of 1. Its growth and margins are far ahead of anything else that reported, and it beat on revenue and EPS with a Q2 guide above consensus. But the guide is only modestly above, and the stock ran about 20% into the report.</p><div class=\"tablewrap\"><table><tr><th>Item</th><th>Result</th><th>Year ago / growth</th><th>Estimate</th></tr><tr><td>Revenue (FQ1-27)</td><td>$63.61B</td><td>$13.64B, about +366% (+17% vs FQ4)</td><td>$61.8–62.2B</td></tr><tr><td>Non-GAAP EPS</td><td>$39.93</td><td>n/a</td><td>$38.44</td></tr><tr><td>Gross margin (non-GAAP)</td><td>87.0%</td><td>n/a</td><td>n/a</td></tr><tr><td>Operating cash flow</td><td>$48.25B</td><td>$8.41B</td><td>n/a</td></tr><tr><td>Q2 revenue guide</td><td>$68.0B ± $1.5B</td><td>n/a</td><td>about $67.4–67.6B</td></tr><tr><td>Q2 EPS guide (non-GAAP)</td><td>$43.50 ± $1.00</td><td>n/a</td><td>about $42.22</td></tr></table></div><p><b>Why it qualifies:</b> growth comes from AI-driven memory demand (HBM is described as sold out), not acquisitions. Adjusted free cash flow was $36.5B in the quarter. Cash and investments total $119B against about $4.7B of debt. The buyback authorization was raised by $36B.</p><p><b>Red flags:</b> the Q2 revenue guide is less than 1% above consensus, a modest raise for a stock that rose about 20% in the five sessions before the report. Wells Fargo downgraded it to Equal Weight on Thursday. An 87% gross margin is a peak-cycle level in a historically cyclical business, and capex is heavy (about $11.7B net this quarter, plus a $25B New York packaging plant). The buyback is tied to CHIPS Act terms. GAAP net income ($47.2B) exceeds non-GAAP ($45.9B), which is worth checking in the 10-Q. AI-linked names are weak this morning.</p><p><b>Setup:</b> not beaten down; the stock ran into the print.</p><p><b>Next earnings:</b> not confirmed. Micron usually reports in late March, outside the 6-week window.</p></div><h2>Reported but failed</h2><div class=\"tablewrap\"><table><tr><th>Ticker</th><th>Why it failed</th></tr><tr><td><span class=\"tk\">NKE</span></td><td>Nike, Thu AMC: revenue −11% to $11.02B, vs $11.10B expected. EPS of $0.37 missed $0.38. Greater China fell 29%. The full-year outlook still calls for a high-single-digit revenue decline. $33.03 pre-market, <span class=\"down\">−2.9%</span>.</td></tr><tr><td><span class=\"tk\">DRI</span></td><td>Darden, Fri BMO: sales +6.0% to $3.29B. Diluted EPS from continuing operations was $2.21, and the FY27 EPS guide is $11.20–11.35. It also announced an Uber delivery deal for Olive Garden. Solid, but growth is far below 15%. About $250 pre-market, <span class=\"up\">+8%</span>.</td></tr><tr><td><span class=\"tk\">CCL</span></td><td>Carnival, Fri BMO: no release was found at run time. Consensus called for only about 2% revenue growth and a 35% EPS decline on fuel costs, so it would not clear the bar. $29.20 pre-market, <span class=\"down\">−0.5%</span>.</td></tr><tr><td><span class=\"tk\">WGO</span></td><td>Winnebago, Fri BMO: Q1 revenue −9.9% to $633.1M. Adj. EPS fell to $0.22 from $0.38, with a GAAP loss. Operating cash flow was −$60.7M, and net leverage rose to 2.9x.</td></tr></table></div><h2>Macro</h2><p>Thursday was a broad rally: headlines put the S&amp;P 500 up about 3.2% and the Nasdaq up about 4%, with every S&amp;P sector higher, even as the ECB raised rates. This morning futures are giving some of it back. At 7:45 a.m. ET, SPY was down 0.5%, QQQ down 0.5% and IWM up 0.1%. Memory and AI names are weaker after Micron, with Sandisk down about 5.9% pre-market. University of Michigan consumer sentiment comes out at 10:00 a.m. ET (forecast 55.7 vs 51.5 prior).</p><h2>Reporting in 3–5 days: setups to watch</h2><p>None today. The window (Wed Dec 23, Thu Dec 24 half-day, Mon Dec 28) has no confirmed report from a company that fits this screen:</p><ul><li><b>Dec 23:</b> the calendars list only micro caps (enGene, Millennial Potash). Older listings placing Micron and General Mills on Dec 23 are stale; both already reported this week.</li><li><b>Dec 28:</b> one calendar lists about 40 names, including FedEx (FDX), Hub Group (HUBG) and Driven Brands (DRVN), but every one is marked \"projected\", and no company confirmation was found. These dates were not verified and are not used.</li><li><b>Paychex (PAYX) and KB Home (KBH)</b> report Tue Dec 22, which is now only 2 trading days out. Neither made yesterday's list (Paychex: estimate cuts and about 6% growth; KB Home: weak read-through from Lennar).</li></ul><p class=\"note\">Watch list only, not tracked picks. Setups are meant to be exited before the report.</p><p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "Micron FQ1 2027 press release",
+     "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+    },
+    {
+     "title": "Quartz: Micron record revenue and guidance",
+     "url": "https://qz.com/micron-record-revenue-guidance-ai-memory-demand-121726"
+    },
+    {
+     "title": "Winnebago Q1 FY27 release (SEC 8-K Ex. 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000107687/000162828026080245/exh991earningsrelease-q120.htm"
+    },
+    {
+     "title": "GuruFocus: Carnival Q4 preview",
+     "url": "https://www.gurufocus.com/news/9262474/ccl-q4-earnings-preview-carnival-eyes-fy2027-guidance"
+    },
+    {
+     "title": "Unusual Whales: pre-market brief Dec 18 (Micron, Nike, Darden)",
+     "url": "https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18"
+    },
+    {
+     "title": "Earnings Whispers: before the open Dec 18",
+     "url": "https://www.earningswhispers.com/calendar/20261218/1"
+    },
+    {
+     "title": "EarningsToday: Dec 17 calendar",
+     "url": "https://www.earningstoday.com/earnings-calendar/daily/2026-12-17"
+    },
+    {
+     "title": "Everhint: Dec 17 evening earnings update",
+     "url": "https://www.everhint.com/earnings-reports-december-17-2026-evening-update-last-24-hours-pacific-time/"
+    },
+    {
+     "title": "TipRanks earnings calendar Dec 23",
+     "url": "https://www.tipranks.com/calendars/earnings/2026-12-23"
+    },
+    {
+     "title": "TipRanks earnings calendar Dec 21",
+     "url": "https://www.tipranks.com/calendars/earnings/2026-12-21"
+    },
+    {
+     "title": "NextEarningsDate: December 2026",
+     "url": "https://www.nextearningsdate.com/202612.html"
+    },
+    {
+     "title": "TheStreet: earnings week of Dec 21",
+     "url": "https://pro.thestreet.com/earnings/week/2026-12-21"
+    }
+   ]
+  },
+  {
    "date": "2026-12-17",
    "screen": "under20",
    "headline": "No Under $20 qualifiers: Yuanbao grew 24% and is very profitable, but it trades only about 36,000 shares a day",
