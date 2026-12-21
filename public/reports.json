@@ -1,6 +1,100 @@
 {
  "reports": [
   {
+   "date": "2026-12-21",
+   "screen": "under20",
+   "headline": "No Under $50 qualifiers: no company above the size floor reported Friday after the close or this morning",
+   "summary": "The earnings calendars show no reports after Friday's close or before Monday's open, so there is nothing to screen in the first session using the $50 dividing line. No confirmed reports fall in the Dec 24–29 setup window either.",
+   "html": "<h2>Finalists</h2><p>None today. No company with a market cap above about $300M reported between Friday's close and this morning's open.</p><h2>Reported but failed</h2><p>Nothing that reported in this window cleared the size floor. Friday after the close, the calendars (Nasdaq, Digrin, NextEarningsDate) list no reporters. This morning before the open, none are listed either. RF Industries (RFIL) reports tonight after the close and will be covered in tomorrow's screen.</p><p class=\"note\">Friday's pre-market reporters (Carnival, Darden, Winnebago, CSPi) and Thursday's after-close names (Micron, Nike, BlackBerry) were screened in the Dec 18 reports. This is the first day of the new $50 dividing line between the two screens.</p><h2>Macro</h2><p>Friday closed strongly: the S&amp;P 500 rose 1.5% to 7,301.33, the Nasdaq 1.9% and the Dow 1.2% (about 600 points), a third straight gain that took the Nasdaq back out of correction territory. Consumer sentiment came in at a 10-month high. Cleveland Fed President Hammack said more rate hikes may be needed next year. Oil settled near $81.50, up 4.5% on the week. Memory names slipped after Micron. This is a holiday-shortened week (markets are closed Fri Dec 25). No verified pre-market futures read for this morning was found at run time.</p><h2>Reporting in 3–5 days: setups to watch</h2><p>None priced under $50. The window runs Thu Dec 24 to Tue Dec 29 (markets are closed Dec 25), and the calendars list no confirmed reports in it. Compass Diversified (CODI) still shows a \"projected\" Dec 28 date on one calendar, but the company already reported its Q3 2026 results, so that listing looks stale.</p><p class=\"note\">Watch list only, not tracked picks. Setups are meant to be exited before the report.</p><p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "StockTitan: Earnings calendar, week of Dec 21, 2026",
+     "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026"
+    },
+    {
+     "title": "NextEarningsDate: December 2026 calendar",
+     "url": "https://www.nextearningsdate.com/202612.html"
+    },
+    {
+     "title": "Digrin: Earnings calendar Dec 18, 2026",
+     "url": "https://www.digrin.com/stocks/earnings_calendar/2026-12-18"
+    },
+    {
+     "title": "Digrin: Earnings calendar Dec 28, 2026",
+     "url": "https://www.digrin.com/stocks/earnings_calendar/2026-12-28"
+    },
+    {
+     "title": "TheStreet Pro: Earnings, week of Dec 21–25",
+     "url": "https://pro.thestreet.com/earnings/week/2026-12-21"
+    },
+    {
+     "title": "La Nación/AP: How major US stock indexes fared Friday 12/18/2026",
+     "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+    },
+    {
+     "title": "Finviz/Schaeffer's: Dow adds 600 points as stocks secure weekly wins",
+     "url": "https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins"
+    },
+    {
+     "title": "Compass Diversified reports Q3 2026 results",
+     "url": "https://finviz.com/news/415899/compass-diversified-reports-third-quarter-2026-financial-results"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "screen": "all",
+   "headline": "No $50+ qualifiers: an empty Christmas-week calendar, with Paychex and KB Home due tomorrow",
+   "summary": "No company reported between Friday's close and this morning's open. Paychex and KB Home report Tuesday, which is too close for the 3–5 day setup window, and nothing confirmed falls in Dec 24–29.",
+   "html": "<h2>Finalists</h2><p>None today. No company priced around $50 or higher reported between Friday's close and this morning's open.</p><h2>Reported but failed</h2><p>Nothing that reported in this window cleared the size floor. Friday after the close, the calendars (Nasdaq, Digrin, NextEarningsDate) list no reporters. This morning before the open, none are listed either. RF Industries (RFIL) reports tonight after the close and will be covered in tomorrow's screen.</p><p class=\"note\">Friday's pre-market reporters (Carnival, Darden, Winnebago, CSPi) and Thursday's after-close names (Micron, Nike, BlackBerry) were screened in the Dec 18 reports. This is the first day of the new $50 dividing line between the two screens.</p><h2>Macro</h2><p>Friday closed strongly: the S&amp;P 500 rose 1.5% to 7,301.33, the Nasdaq 1.9% and the Dow 1.2% (about 600 points), a third straight gain that took the Nasdaq back out of correction territory. Consumer sentiment came in at a 10-month high. Cleveland Fed President Hammack said more rate hikes may be needed next year. Oil settled near $81.50, up 4.5% on the week. Memory names slipped after Micron. This is a holiday-shortened week (markets are closed Fri Dec 25). No verified pre-market futures read for this morning was found at run time.</p><h2>Reporting in 3–5 days: setups to watch</h2><p>None. The window runs Thu Dec 24 to Tue Dec 29 (markets are closed Dec 25), and the calendars list no confirmed reports in it. The week's two notable confirmed reports fall tomorrow, Tue Dec 22, which is only one trading day out: Paychex (PAYX, before the open, EPS consensus about $1.29) and KB Home (KBH, after the close, EPS consensus about $1.19, against a weak housing backdrop). Lamb Weston confirmed Jan 7, 2027, and FedEx's date is not confirmed.</p><p class=\"note\">Watch list only, not tracked picks. Setups are meant to be exited before the report.</p><p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "StockTitan: Earnings calendar, week of Dec 21, 2026",
+     "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026"
+    },
+    {
+     "title": "NextEarningsDate: December 2026 calendar",
+     "url": "https://www.nextearningsdate.com/202612.html"
+    },
+    {
+     "title": "Digrin: Earnings calendar Dec 18, 2026",
+     "url": "https://www.digrin.com/stocks/earnings_calendar/2026-12-18"
+    },
+    {
+     "title": "Digrin: Earnings calendar Dec 28, 2026",
+     "url": "https://www.digrin.com/stocks/earnings_calendar/2026-12-28"
+    },
+    {
+     "title": "TheStreet Pro: Earnings, week of Dec 21–25",
+     "url": "https://pro.thestreet.com/earnings/week/2026-12-21"
+    },
+    {
+     "title": "La Nación/AP: How major US stock indexes fared Friday 12/18/2026",
+     "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+    },
+    {
+     "title": "Finviz/Schaeffer's: Dow adds 600 points as stocks secure weekly wins",
+     "url": "https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins"
+    },
+    {
+     "title": "Compass Diversified reports Q3 2026 results",
+     "url": "https://finviz.com/news/415899/compass-diversified-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "title": "Paychex schedules Q2 FY27 call on Dec 22, 2026",
+     "url": "https://finviz.com/news/431232/paychex-schedules-second-quarter-fiscal-2027-earnings-conference-call-on-december-22-2026"
+    },
+    {
+     "title": "KB Home to release Q4 2026 earnings on Dec 22, 2026",
+     "url": "https://finviz.com/news/431438/kb-home-to-release-2026-fourth-quarter-and-full-year-earnings-on-december-22-2026"
+    },
+    {
+     "title": "Lamb Weston to announce Q2 FY27 results on Jan 7, 2027",
+     "url": "https://finviz.com/news/432366/lamb-weston-to-announce-fiscal-year-2027-second-quarter-financial-results-on-january-7-2027"
+    }
+   ]
+  },
+  {
    "date": "2026-12-18",
    "screen": "under20",
    "headline": "No Under $20 qualifiers: BlackBerry beat estimates, but growth slowed to 15% from 26%",
