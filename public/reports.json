@@ -1,6 +1,64 @@
 {
  "reports": [
   {
+   "date": "2026-12-23",
+   "screen": "under20",
+   "headline": "No Under $100 qualifiers: KB Home revenue fell 9% and orders dropped 24%; no other company above the size floor reported",
+   "summary": "KB Home was the only report above the size floor. Revenue fell 9%, net orders dropped 24% and margins are guided lower, so it fails the earnings test. The only reports this morning were micro caps, and today's main market driver is the 8:30am PCE and GDP data.",
+   "html": "<h2>Finalists</h2><p>None today. This is the first run with the $100 dividing line.</p><h2>Reported but failed</h2><div class=\"card\"><p><span class=\"tk\">KBH</span> KB Home (about $40 before the report; pre-market move not verified). <b>Failed on earnings.</b> Fiscal Q4 revenue $1.54B, down 9% YoY. Diluted EPS $1.07 vs $1.55 a year ago. Net orders down 24%, and the cancellation rate rose to 25% from 18%. Housing gross margin was 14.1% vs 17.0%, and Q1 margin is guided to 11.2–12.8%. Debt-to-capital rose to 32.1%. On the other hand, it bought back $205M of stock in FY26, has $1.27B of liquidity, and traded about 15% lower over the past month before the report. Shrinking revenue and margins rule it out on both paths.</p></div><p>Wednesday's pre-market reporters (CYBL, CYCA, MLEC) and SRX Global (SRXH, Tuesday) are below the $300M size floor or lack active options.</p><h2>Macro</h2><p>The main event is the 8:30am ET release: November PCE inflation, the third estimate of Q3 GDP and durable goods. New home sales follow at 10am. Christmas Eve on Thursday is a half day (close 1pm ET), and markets are closed Friday. The Fed raised rates to 4.00–4.25% on Dec 9, and markets price a high chance of another hike in January, so a hot PCE print is the main risk today.</p><h2>Reporting in 3–5 days: setups to watch</h2><p>None. Calendars for Dec 28–30 list only micro caps, SPACs and closed-end funds below the $300M floor. The calendar stays quiet until mid-January.</p><p class=\"note\">Watch list only, not tracked picks. Setups are meant to be exited before the report.</p><p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "KB Home Q4 2026 earnings release (SEC 8-K Ex. 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000795266/000079526626000085/exh991kbh-earningsrelease1.htm"
+    },
+    {
+     "title": "StockStory: KB Home earnings preview (Dec 21, 2026)",
+     "url": "https://stockstory.org/us/stocks/nyse/kbh/news/earnings/kb-home-to-report-earnings-tomorrow-here-is-what-to-expect"
+    },
+    {
+     "title": "Stock Titan: Earnings calendar, week of Dec 21, 2026",
+     "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026"
+    },
+    {
+     "title": "Gotrade: Weekly economic outlook, Dec 21, 2026",
+     "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/"
+    },
+    {
+     "title": "BBN Times: S&P 500 futures and Christmas week preview (Dec 20, 2026)",
+     "url": "https://www.bbntimes.com/financial/s-p-500-futures-rise-1-53-to-7-372-as-the-ai-rebound-lifts-wall-street-what-to-expect-before-pce-inflation-and-the-christmas-week"
+    },
+    {
+     "title": "Tapeboard earnings calendar (Dec 23 – Jan 1)",
+     "url": "https://tapeboard.com/earnings-calendar"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "screen": "all",
+   "headline": "No $100+ qualifiers: no company priced $100 or more reported Tuesday after the close or this morning",
+   "summary": "No company priced $100 or more reported in this window. KB Home (about $40) is covered in the Under $100 report and failed there. The calendar stays quiet until mid-January, so the market will trade on today's PCE and GDP data.",
+   "html": "<h2>Finalists</h2><p>None today. No company priced $100+ reported since Tuesday's close.</p><h2>Reported but failed</h2><p>None in this price range. KB Home, the only report above the size floor, trades near $40 and failed the Under $100 screen on earnings (revenue −9%, orders −24%).</p><h2>Macro</h2><p>The main event is the 8:30am ET release: November PCE inflation, the third estimate of Q3 GDP and durable goods. New home sales follow at 10am. Christmas Eve on Thursday is a half day (close 1pm ET), and markets are closed Friday. The Fed raised rates to 4.00–4.25% on Dec 9, and markets price a high chance of another hike in January, so a hot PCE print is the main risk today.</p><h2>Reporting in 3–5 days: setups to watch</h2><p>None priced $100+. The Dec 28–30 calendar has no company above the size floor.</p><p class=\"note\">Watch list only, not tracked picks. Setups are meant to be exited before the report.</p><p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "Stock Titan: Earnings calendar, week of Dec 21, 2026",
+     "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026"
+    },
+    {
+     "title": "Gotrade: Weekly economic outlook, Dec 21, 2026",
+     "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/"
+    },
+    {
+     "title": "BBN Times: S&P 500 futures and Christmas week preview (Dec 20, 2026)",
+     "url": "https://www.bbntimes.com/financial/s-p-500-futures-rise-1-53-to-7-372-as-the-ai-rebound-lifts-wall-street-what-to-expect-before-pce-inflation-and-the-christmas-week"
+    },
+    {
+     "title": "Tapeboard earnings calendar (Dec 23 – Jan 1)",
+     "url": "https://tapeboard.com/earnings-calendar"
+    }
+   ]
+  },
+  {
    "date": "2026-12-22",
    "screen": "under20",
    "headline": "No Under $50 qualifiers: only micro caps reported, and RF Industries' 10% growth missed the bar anyway",
