@@ -1,6 +1,56 @@
 {
  "reports": [
   {
+   "date": "2026-12-24",
+   "screen": "under20",
+   "headline": "No qualifiers: the Christmas Eve session had essentially no earnings",
+   "summary": "Nothing in the universe reported after Wednesday's close or before Thursday's open. Daily Journal (DJCO) posted 9.7% annual growth but a 5.1% Q4 revenue decline, and it lacks active options. No setups: next week's calendar is micro caps and funds only.",
+   "html": "<h2>Finalists</h2><p>None today. The holiday session had essentially no earnings: nothing in the universe reported after Wednesday's close or before Thursday's open.</p><h2>Reported but failed</h2><div class=\"card\"><p><span class=\"tk\">DJCO</span> Daily Journal (FY ended Sept 30, released Dec 23; price and move not verified). <b>Failed on earnings and universe.</b> FY revenue $96.2M, up 9.7%; Q4 revenue $27.0M, down 5.1%. Net loss of $(39.55)/share, driven by $90.9M of unrealized securities losses. No guidance. On the other hand, operating income rose to $11.1M from $9.5M, Journal Technologies revenue grew 10.9% (public service fees up 34.7%), it holds $402M of marketable securities, and it repaid its margin loan after year-end. Options aren't actively traded, and a shrinking Q4 rules it out regardless.</p></div><p>The only pre-market listing, AFB (AllianceBernstein National Municipal Income Fund), is a closed-end fund and outside the universe.</p><h2>Macro</h2><p>Christmas Eve half session: stocks close at 1pm ET, bonds at 2pm ET, and markets are closed Friday. Index futures were up about 0.2% early. Yahoo Finance reports the US and China agreed to extend their trade truce to July 10, 2027; China had not confirmed it. Traders are also watching whether the chip export-control bill gets signed or vetoed. A Yahoo headline points to a hot PCE inflation print yesterday and higher odds of a January hike, but the article text wasn't available to verify the figures.</p><h2>Reporting in 3–5 days: setups to watch</h2><p>None. Calendars for Dec 29–31 list only micro caps, closed-end funds and trusts (TAYD, NRT, DVLT, SJ, BRW, SABA and others), all below the $300M floor or without active options. Ennis (EBF, about $0.5B) reports Dec 28, which is only 1 trading day out, and isn't a growth setup. The calendar stays quiet until mid-January.</p><p class=\"note\">Watch list only, not tracked picks. Setups are meant to be exited before the report.</p><p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "Daily Journal Corporation Announces Fiscal Year 2026 Financial Results (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/23/3427163/26116/en/daily-journal-corporation-announces-fiscal-year-2026-financial-results.html"
+    },
+    {
+     "title": "Stock market today, Dec 24 (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+    },
+    {
+     "title": "Tapeboard earnings calendar",
+     "url": "https://tapeboard.com/earnings-calendar"
+    },
+    {
+     "title": "Earnings Compass: week of Dec 28, 2026",
+     "url": "https://earningscompass.app/earnings/week/2026-12-28"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "screen": "all",
+   "headline": "No qualifiers: no $100+ names reported for the holiday session",
+   "summary": "No company priced around $100 or above reported after Wednesday's close or before Thursday's open. No $100+ setups either: no large caps report Dec 29–31.",
+   "html": "<h2>Finalists</h2><p>None today. No company priced around $100 or above reported after Wednesday's close or before Thursday's open.</p><h2>Reported but failed</h2><p>No $100+ names reported. Daily Journal (DJCO; usually priced well above $100, today's price not verified) fails the universe (no active options) and the earnings test (Q4 revenue down 5.1%, FY growth 9.7%, no guidance). Details are in the Under $100 report.</p><h2>Macro</h2><p>Christmas Eve half session: stocks close at 1pm ET, bonds at 2pm ET, and markets are closed Friday. Index futures were up about 0.2% early. Yahoo Finance reports the US and China agreed to extend their trade truce to July 10, 2027; China had not confirmed it. Traders are also watching whether the chip export-control bill gets signed or vetoed. A Yahoo headline points to a hot PCE inflation print yesterday and higher odds of a January hike, but the article text wasn't available to verify the figures.</p><h2>Reporting in 3–5 days: setups to watch</h2><p>None. No $100+ company is scheduled to report Dec 29–31. The next large-cap reports start in mid-January.</p><p class=\"note\">Watch list only, not tracked picks. Setups are meant to be exited before the report.</p><p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "Daily Journal Corporation Announces Fiscal Year 2026 Financial Results (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/23/3427163/26116/en/daily-journal-corporation-announces-fiscal-year-2026-financial-results.html"
+    },
+    {
+     "title": "Stock market today, Dec 24 (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+    },
+    {
+     "title": "Tapeboard earnings calendar",
+     "url": "https://tapeboard.com/earnings-calendar"
+    },
+    {
+     "title": "Earnings Compass: week of Dec 28, 2026",
+     "url": "https://earningscompass.app/earnings/week/2026-12-28"
+    }
+   ]
+  },
+  {
    "date": "2026-12-23",
    "screen": "under20",
    "headline": "No Under $100 qualifiers: KB Home revenue fell 9% and orders dropped 24%; no other company above the size floor reported",
