@@ -1,6 +1,64 @@
 {
  "reports": [
   {
+   "date": "2026-12-25",
+   "screen": "under20",
+   "headline": "No qualifiers: markets are closed for Christmas, and no US company in the universe reported after Thursday's half session",
+   "summary": "Markets are closed Friday for Christmas. Nothing in the universe reported after Thursday's early close or this morning; the only listings were Japanese and UK companies and a micro cap. No setups: Dec 30–31 lists only micro caps.",
+   "html": "<h2>Finalists</h2><p>None today. US markets are closed for Christmas, and no US-listed company in the universe reported after Thursday's 1pm close or this morning.</p><h2>Reported but failed</h2><p>No names in the universe. The calendars list only Tokyo- and London-listed companies (Heiwado, Victoria PLC, J. Front Retailing, Takashimaya, Okuwa), which have no US options, plus USBC, Inc. (about $128M market cap, below the $300M floor).</p><h2>Macro</h2><p>US stock and bond markets are closed Friday, Dec 25 for Christmas. Trading resumes Monday, Dec 28. New Year's Day (Friday, Jan 1) is also a market holiday.</p><h2>Reporting in 3–5 days: setups to watch</h2><p>None. Wednesday, Dec 30 lists only micro caps (Taylor Devices at about $184M, Idaho Copper, Kaival Brands, Auto Parts 4Less), all below the $300M floor. Nothing is scheduled for Dec 31, and Jan 1 is a holiday. The Jan 4 calendar could not be loaded; a search turned up no notable reports that day.</p><p class=\"note\">Watch list only, not tracked picks. Setups are meant to be exited before the report.</p><p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "Digrin earnings calendar, Dec 24, 2026",
+     "url": "https://www.digrin.com/stocks/earnings_calendar/2026-12-24"
+    },
+    {
+     "title": "Digrin earnings calendar, Dec 25, 2026",
+     "url": "https://www.digrin.com/stocks/earnings_calendar/2026-12-25"
+    },
+    {
+     "title": "Digrin earnings calendar, Dec 30, 2026",
+     "url": "https://www.digrin.com/stocks/earnings_calendar/2026-12-30"
+    },
+    {
+     "title": "Digrin earnings calendar, Dec 31, 2026",
+     "url": "https://www.digrin.com/stocks/earnings_calendar/2026-12-31"
+    },
+    {
+     "title": "Digrin earnings calendar, Jan 1, 2027",
+     "url": "https://www.digrin.com/stocks/earnings_calendar/2027-01-01"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "screen": "all",
+   "headline": "No $100+ qualifiers: markets are closed for Christmas, and no company priced $100 or more reported",
+   "summary": "Markets are closed Friday for Christmas, and no company priced around $100 or above reported after Thursday's half session or this morning. No $100+ setups: no large caps report Dec 30–Jan 4 on the calendars checked.",
+   "html": "<h2>Finalists</h2><p>None today. Markets are closed for Christmas, and no company priced around $100 or above reported after Thursday's 1pm close or this morning.</p><h2>Reported but failed</h2><p>No $100+ names reported. The few listings were Japanese and UK companies without US options, and a micro cap (details in the Under $100 report).</p><h2>Macro</h2><p>US stock and bond markets are closed Friday, Dec 25 for Christmas. Trading resumes Monday, Dec 28. New Year's Day (Friday, Jan 1) is also a market holiday.</p><h2>Reporting in 3–5 days: setups to watch</h2><p>None. No $100+ company is scheduled to report Dec 30–31, and Jan 1 is a holiday. The Jan 4 calendar could not be loaded; a search turned up no notable reports that day. Large-cap reports resume in mid-January.</p><p class=\"note\">Watch list only, not tracked picks. Setups are meant to be exited before the report.</p><p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "Digrin earnings calendar, Dec 24, 2026",
+     "url": "https://www.digrin.com/stocks/earnings_calendar/2026-12-24"
+    },
+    {
+     "title": "Digrin earnings calendar, Dec 25, 2026",
+     "url": "https://www.digrin.com/stocks/earnings_calendar/2026-12-25"
+    },
+    {
+     "title": "Digrin earnings calendar, Dec 30, 2026",
+     "url": "https://www.digrin.com/stocks/earnings_calendar/2026-12-30"
+    },
+    {
+     "title": "Digrin earnings calendar, Dec 31, 2026",
+     "url": "https://www.digrin.com/stocks/earnings_calendar/2026-12-31"
+    },
+    {
+     "title": "Digrin earnings calendar, Jan 1, 2027",
+     "url": "https://www.digrin.com/stocks/earnings_calendar/2027-01-01"
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "screen": "under20",
    "headline": "No qualifiers: the Christmas Eve session had essentially no earnings",
