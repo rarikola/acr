@@ -1,6 +1,84 @@
 {
  "reports": [
   {
+   "date": "2026-12-31",
+   "screen": "under20",
+   "headline": "No Under $100 qualifiers on New Year's Eve; no setups stand out for Jan 6–8",
+   "summary": "Only micro-caps appeared in the reporting window, and none pass the screen. Penguin Solutions rolls off the setups list as its Jan 5 report is now two trading days away; Jefferies and Applied Digital were checked and left off.",
+   "html": "<h2>Finalists</h2><p>None. No company in the Under $100 universe reported after Wednesday's close or before Thursday's open; New Year's Eve calendars are close to empty.</p><h2>Reported but failed</h2><ul><li><span class=\"tk\">CETX</span> Cemtrex (FY ended Sept 30, Dec 30 after close): failed on earnings and on the universe rules (micro-cap). Revenue fell 2.0% to $75.0M and it remains loss-making. On the other hand, the net loss narrowed to $21.8M from $28.2M.</li><li>enGene (ENGN) and Sidus Space (SIDU) appear on one calendar as \"expected\" Dec 31 reporters, but no release was found and neither date is confirmed; both would fail anyway (pre-revenue biotech and a micro-cap).</li></ul><h2>Reporting in 3–5 days: setups to watch</h2><p>No Under $100 setup stands out for Jan 6–8.</p><p>Checked and left off: <span class=\"tk\">JEF</span> Jefferies (about $40 on Dec 22–23, Wed Jan 6 after close, company-confirmed): consensus expects EPS of $0.87, down from $0.96 a year ago, and Oppenheimer cut its target to $65 on Dec 18. On the other hand, it beat last quarter (adj. EPS $1.08 vs $1.00, record advisory revenue up 25%), shares are well below most targets, and it bought back stock near $52. <span class=\"tk\">APLD</span> Applied Digital (Thu Jan 7 after close, company-confirmed): missed EPS consensus in each of the last four quarters and is still loss-making; on the other hand, revenue is expected near $169M with data-center leasing ramping. Conagra and Cal-Maine (Jan 6) stay off on falling sales. Penguin Solutions (Jan 5 after close) drops off the list because it is now only two trading days away; it was the one Under $100 setup on Tuesday and Wednesday.</p><p class=\"note\">Watch list only, not tracked picks. Setups are meant to be exited before the report.</p><h2>Macro</h2><p>Wednesday closed lower for a third straight day (S&amp;P 500 −0.84% to 7,331.44, Nasdaq −0.83%, Dow −0.98% to 49,962.51) after the December Fed minutes showed almost all participants saw further rate increases as likely appropriate; futures priced about an 85% chance of a quarter-point hike at the Jan 26–27 meeting. The 10-year Treasury yield held near 5.07%. Cybersecurity names rallied (Rubrik +10%, SentinelOne +8%) while Nvidia fell 2.5% and materials lagged. Today is the last trading session of 2026; markets are closed Friday, Jan 1.</p><p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "Stock Market Today, December 30, 2026 (Stock Titan)",
+     "url": "https://stocktitan.net/articles/stock-market-today-live-december-30-2026"
+    },
+    {
+     "title": "Earnings calendar December 2026 (Breakaway)",
+     "url": "https://getbreakaway.com/earnings/2026-12"
+    },
+    {
+     "title": "After-hours earnings Dec 30, 2026: Cemtrex",
+     "url": "https://analysisofficial.substack.com/p/after-hours-technology-earnings-wednesday-6d5"
+    },
+    {
+     "title": "Jefferies to release Q4 2026 results on January 6, 2027",
+     "url": "https://www.morningstar.com/news/business-wire/20261216099358/jefferies-to-release-its-fourth-quarter-and-annual-2026-financial-results-on-january-6-2027"
+    },
+    {
+     "title": "Jefferies Q4 preview, estimates and targets (Benzinga)",
+     "url": "https://www.benzinga.com/node/64398880"
+    },
+    {
+     "title": "Jefferies Q3 2026 results recap",
+     "url": "https://finviz.com/news/396319/jefferies-financial-shares-fall-as-fixed-income-and-asset-management-revenue-declines"
+    },
+    {
+     "title": "Applied Digital to report Q2 results on Thursday",
+     "url": "https://www.el-fondo.com/en/news/applied-digital-to-report-second-quarter-results-on-thursday"
+    },
+    {
+     "title": "Conagra Brands Q2 FY27 earnings date",
+     "url": "https://www.nasdaq.com/press-release/conagra-brands-release-fiscal-2027-second-quarter-earnings-january-6-2027-2026-12-04"
+    },
+    {
+     "title": "Cal-Maine Foods Q2 FY27 earnings date",
+     "url": "https://www.stocktitan.net/news/CALM/cal-maine-foods-schedules-second-quarter-fiscal-2027-earnings-7tjuh682g66q.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "screen": "all",
+   "headline": "No $100+ reporters today; TD SYNNEX (Jan 7) stays the one setup to watch",
+   "summary": "No company priced $100 or more reported since Wednesday's close. TD SYNNEX, reporting Jan 7 before the open, remains on the setups list on 38% growth and rising estimates, with heavy cash burn and a hawkish Fed as the main risks.",
+   "html": "<h2>Finalists</h2><p>None. No company priced $100 or more reported after Wednesday's close or before Thursday's open.</p><h2>Reported but failed</h2><p>No $100+ names reported in this window.</p><h2>Reporting in 3–5 days: setups to watch</h2><div class=\"tablewrap\"><table><tr><th>Ticker</th><th>Price</th><th>Reports</th><th>Why it's on the list</th><th>Main risk</th></tr><tr><td><span class=\"tk\">SNX</span> TD SYNNEX (repeat)</td><td>$242.60 (Dec 23 close; later closes not verified)</td><td>Thu Jan 7, before open (company-confirmed date)</td><td>Last quarter: revenue $21.6B (+37.7%), non-GAAP EPS $5.68 (+59%), beat on revenue and EPS, and guided above consensus. Consensus expects EPS $6.01 vs $3.83 a year ago; UBS and Morgan Stanley raised targets to $379 and $359 after the report. Still about 19% below its $298.77 52-week high.</td><td>Cash burn: nine-month free cash flow was −$2.24B to fund AI-hardware inventory, and borrowings rose to about $5.5B; the market is falling on rate-hike fears and tech is under pressure. On the other hand, the burn is working capital behind record billings (+40%), and it keeps buying back stock and raised its dividend 9%.</td></tr></table></div><p class=\"note\">Watch list only, not tracked picks. Setups are meant to be exited before the report.</p><p>Checked and left off: AAR (Jan 6 after close; organic growth near 11% and post-deal leverage not verified), Acuity (Jan 7; sales growth about 3%), Constellation Brands (Jan 7; sales expected to decline). Delta (DAL) shows Jan 8 on one calendar only as an estimate and is not confirmed.</p><h2>Macro</h2><p>Wednesday closed lower for a third straight day (S&amp;P 500 −0.84% to 7,331.44, Nasdaq −0.83%, Dow −0.98% to 49,962.51) after the December Fed minutes showed almost all participants saw further rate increases as likely appropriate; futures priced about an 85% chance of a quarter-point hike at the Jan 26–27 meeting. The 10-year Treasury yield held near 5.07%. Cybersecurity names rallied (Rubrik +10%, SentinelOne +8%) while Nvidia fell 2.5% and materials lagged. Today is the last trading session of 2026; markets are closed Friday, Jan 1.</p><p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "Stock Market Today, December 30, 2026 (Stock Titan)",
+     "url": "https://stocktitan.net/articles/stock-market-today-live-december-30-2026"
+    },
+    {
+     "title": "Earnings calendar December 2026 (Breakaway)",
+     "url": "https://getbreakaway.com/earnings/2026-12"
+    },
+    {
+     "title": "TD SYNNEX FY26 Q3 press release (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001177394/000162828026063314/ex991-fy26q3pressrelease.htm"
+    },
+    {
+     "title": "TD Synnex shares up 3.5% on Dec 17 (GuruFocus)",
+     "url": "https://www.gurufocus.com/news/9262875/td-synnex-snx-up-35-gf-value-says-overvalued"
+    },
+    {
+     "title": "AAR sets Jan. 6, 2027 for fiscal Q2 earnings",
+     "url": "https://www.stocktitan.net/news/AIR/aar-to-announce-second-quarter-fiscal-year-2027-results-on-january-6-74y8228o3yu3.html"
+    },
+    {
+     "title": "Earnings, week of Jan 4–8 (TheStreet)",
+     "url": "https://pro.thestreet.com/earnings/week/2027-01-04"
+    }
+   ]
+  },
+  {
    "date": "2026-12-30",
    "screen": "under20",
    "headline": "No Under $100 qualifiers in a quiet holiday session; Penguin Solutions (Jan 5) remains the one setup to watch",
