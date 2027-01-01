@@ -1,6 +1,60 @@
 {
  "reports": [
   {
+   "date": "2027-01-01",
+   "screen": "under20",
+   "headline": "No Under $100 qualifiers: markets are closed for New Year's Day and nothing in the universe reported",
+   "summary": "US markets are closed Friday, Jan 1. No company in the Under $100 universe reported after Thursday's close or this morning. No Under $100 setup stands out for Jan 6–8.",
+   "html": "<h2>Finalists</h2><p>None. US markets are closed for New Year's Day, and no company in the Under $100 universe reported after Thursday's close or this morning; calendars list no reports for Jan 1.</p><h2>Reported but failed</h2><p>No names in the universe reported in this window.</p><h2>Reporting in 3–5 days: setups to watch</h2><p>No Under $100 setup stands out for Jan 6–8, the same window as Thursday's report.</p><p>Still off the list, unchanged since Thursday: <span class=\"tk\">JEF</span> Jefferies (Wed Jan 6 after close): consensus expects EPS to fall year over year, though it beat last quarter on record advisory revenue. <span class=\"tk\">APLD</span> Applied Digital (Thu Jan 7 after close): missed EPS in each of the last four quarters and is still loss-making, though data-center leasing revenue is ramping. Conagra and Cal-Maine (Jan 6) stay off on falling sales. Penguin Solutions (Jan 5 after close) is now only two trading days away.</p><p class=\"note\">Watch list only, not tracked picks. Setups are meant to be exited before the report.</p><h2>Macro</h2><p>US stock and bond markets are closed Friday, Jan 1 for New Year's Day; trading resumes Monday, Jan 4. Thursday's final 2026 session fell for a fourth straight day (S&amp;P 500 −0.90% to 7,265.61, Nasdaq −0.96% to 24,493.17, Dow −0.88% to 49,520.78). Reports that the White House was weighing new strikes on Iran lifted Brent about 7%, a 15% tariff on refined copper imports took effect today (copper futures +10%, Freeport-McMoRan +12%), and the 10-year Treasury yield rose more than 14 basis points. 2026 ended with the S&amp;P 500 up 6.1%, the Nasdaq up 5.4% and the Dow up 3%. Markets still expect a Fed rate hike at the Jan 26–27 meeting.</p><p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "Wall Street ends 2026 on four-day losing streak (Dimsum Daily)",
+     "url": "https://www.dimsumdaily.hk/wall-street-ends-2026-on-four-day-losing-streak-cutting-sp-500-annual-gain-to-6-1/"
+    },
+    {
+     "title": "January 2027 earnings calendar (NextEarningsDate)",
+     "url": "https://www.nextearningsdate.com/202701.html"
+    },
+    {
+     "title": "Jefferies to release Q4 2026 results on January 6, 2027",
+     "url": "https://www.morningstar.com/news/business-wire/20261216099358/jefferies-to-release-its-fourth-quarter-and-annual-2026-financial-results-on-january-6-2027"
+    },
+    {
+     "title": "Applied Digital to report Q2 results on Thursday",
+     "url": "https://www.el-fondo.com/en/news/applied-digital-to-report-second-quarter-results-on-thursday"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "screen": "all",
+   "headline": "No $100+ qualifiers on New Year's Day; TD SYNNEX (Jan 7) stays the one setup to watch",
+   "summary": "Markets are closed for New Year's Day, and no company priced $100 or more reported. TD SYNNEX, reporting Jan 7 before the open, remains on the setups list; Thursday's oil and yield spike adds to the macro risk.",
+   "html": "<h2>Finalists</h2><p>None. US markets are closed for New Year's Day, and no company priced $100 or more reported after Thursday's close or this morning.</p><h2>Reported but failed</h2><p>No $100+ names reported in this window.</p><h2>Reporting in 3–5 days: setups to watch</h2><div class=\"tablewrap\"><table><tr><th>Ticker</th><th>Price</th><th>Reports</th><th>Why it's on the list</th><th>Main risk</th></tr><tr><td><span class=\"tk\">SNX</span> TD SYNNEX (repeat)</td><td>$245.82 (Dec 30 intraday, delayed; Dec 31 close not verified)</td><td>Thu Jan 7, before open (company-confirmed date)</td><td>Last quarter: revenue $21.6B (+37.7%), non-GAAP EPS $5.68 (+59%), a beat on revenue and EPS, with guidance above consensus. Consensus expects EPS of $6.01 vs $3.83 a year ago; UBS and Morgan Stanley raised targets to $379 and $359. The stock is still about 18% below its $298.77 52-week high.</td><td>Cash burn: nine-month free cash flow was −$2.24B and borrowings rose to about $5.5B. Thursday's jump in yields and oil and the four-day market slide weigh on tech hardware. On the other hand, the burn is working capital behind record billings (+40%), and the company keeps buying back stock and raised its dividend 9%.</td></tr></table></div><p class=\"note\">Watch list only, not tracked picks. Setups are meant to be exited before the report.</p><p>Still off the list: AAR (Jan 6 after close; organic growth near 11%, post-deal leverage not verified), Acuity (Jan 7; sales growth about 3%), Constellation Brands (Jan 6 after close; sales expected to decline). Delta's date is not confirmed.</p><h2>Macro</h2><p>US stock and bond markets are closed Friday, Jan 1 for New Year's Day; trading resumes Monday, Jan 4. Thursday's final 2026 session fell for a fourth straight day (S&amp;P 500 −0.90% to 7,265.61, Nasdaq −0.96% to 24,493.17, Dow −0.88% to 49,520.78). Reports that the White House was weighing new strikes on Iran lifted Brent about 7%, a 15% tariff on refined copper imports took effect today (copper futures +10%, Freeport-McMoRan +12%), and the 10-year Treasury yield rose more than 14 basis points. 2026 ended with the S&amp;P 500 up 6.1%, the Nasdaq up 5.4% and the Dow up 3%. Markets still expect a Fed rate hike at the Jan 26–27 meeting.</p><p class=\"note\">Pre-market prices can change before the open; implied volatility typically drops after earnings.</p>",
+   "sources": [
+    {
+     "title": "Wall Street ends 2026 on four-day losing streak (Dimsum Daily)",
+     "url": "https://www.dimsumdaily.hk/wall-street-ends-2026-on-four-day-losing-streak-cutting-sp-500-annual-gain-to-6-1/"
+    },
+    {
+     "title": "January 2027 earnings calendar (NextEarningsDate)",
+     "url": "https://www.nextearningsdate.com/202701.html"
+    },
+    {
+     "title": "TD SYNNEX to announce FY2026 Q4 results on January 7, 2027",
+     "url": "https://www.morningstar.com/news/business-wire/20261217332427/td-synnex-to-announce-fiscal-2026-full-year-and-fourth-quarter-results-on-january-7-2027"
+    },
+    {
+     "title": "TD SYNNEX FY26 Q3 press release (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001177394/000162828026063314/ex991-fy26q3pressrelease.htm"
+    },
+    {
+     "title": "SNX quote (FinancialContent)",
+     "url": "https://markets.financialcontent.com/worldnow/quote?Symbol=NY%3ASNX"
+    }
+   ]
+  },
+  {
    "date": "2026-12-31",
    "screen": "under20",
    "headline": "No Under $100 qualifiers on New Year's Eve; no setups stand out for Jan 6–8",
